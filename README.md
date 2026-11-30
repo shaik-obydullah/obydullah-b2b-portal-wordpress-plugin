@@ -1,11 +1,13 @@
 # Obydullah B2B Portal
 
+[![Download from WordPress.org](https://img.shields.io/badge/Download-WordPress.org-%230645ad?logo=wordpress&logoColor=white)](https://wordpress.org/plugins/obydullah-b2b-portal/)
+
+📌 **Download the latest stable release:** https://wordpress.org/plugins/obydullah-b2b-portal/
+
 ![PHP](https://img.shields.io/badge/PHP-8.0-777BB4?logo=php&logoColor=white)
 ![WordPress](https://img.shields.io/badge/WordPress-6.5-21759B?logo=wordpress&logoColor=white)
 ![License](https://img.shields.io/badge/License-GPLv2-orange)
 ![Version](https://img.shields.io/badge/Version-1.0.1-informational)
-
-[Download on WordPress.org](https://wordpress.org/plugins/obydullah-b2b-portal/)
 
 Customer-facing B2B RFQ, quotation, and purchase-order portal for WordPress. A supplier
 manages companies, a catalog, and price lists in wp-admin; approved company contacts log
@@ -199,5 +201,3 @@ docker compose run --rm --no-deps --entrypoint wp wp-cli \
 | `includes/class-obbp-csv.php`        | CSV import/export.                                   |
 | `includes/class-obbp-admin.php`      | Admin screens and the admin action dispatcher.       |
 | `includes/class-obbp-portal.php`     | Front-end portal, shortcodes, quote CSV download.    |
-| `docs/plan.md`                       | Original scope and data model.                       |
-| `docs/cases.md`                      | Case-by-case behaviour and edge cases.               |
