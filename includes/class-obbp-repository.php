@@ -335,7 +335,7 @@ final class OBBP_Repository
         $settings = get_option(OBBP_OPTION_SETTINGS, []);
         $company_list = absint($company['price_list_id'] ?? 0);
         $company_currency = strtoupper(trim((string) ($company['currency'] ?? '')));
-        $default_currency = strtoupper((string) ($settings['default_currency'] ?? 'BDT'));
+        $default_currency = strtoupper((string) ($settings['default_currency'] ?? 'GBP'));
 
         $key = 'price:' . md5(serialize([
             'pid' => $product_id,

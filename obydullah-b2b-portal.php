@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Obydullah B2B Portal
  * Description: Customer-facing B2B portal, companies approve, customers request quotes, and your team quotes and issues purchase orders.
- * Version: 1.0.0
+ * Version: 1.0.1
  * Author: Shaik Obydullah
  * Author URI: https://obydullah.com
  * Text Domain: obydullah-b2b-portal
@@ -17,7 +17,7 @@ if (!defined('ABSPATH')) {
     exit;
 }
 
-define('OBBP_VERSION', '1.0.0');
+define('OBBP_VERSION', '1.0.1');
 define('OBBP_FILE', __FILE__);
 define('OBBP_PATH', plugin_dir_path(__FILE__));
 define('OBBP_URL', plugin_dir_url(__FILE__));

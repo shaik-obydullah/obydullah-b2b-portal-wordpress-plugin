@@ -43,8 +43,8 @@ final class OBBP_Activator
     {
         $defaults = [
             'portal_page_id' => 0,
-            'default_country' => 'BD',
-            'default_currency' => 'BDT',
+            'default_country' => 'GB',
+            'default_currency' => 'GBP',
             'email_from_name' => get_bloginfo('name'),
             'email_enabled' => 1,
             'delete_data_on_uninstall' => 0,
@@ -73,7 +73,7 @@ final class OBBP_Activator
             city varchar(100) NOT NULL DEFAULT '',
             state varchar(100) NOT NULL DEFAULT '',
             postcode varchar(20) NOT NULL DEFAULT '',
-            country char(2) NOT NULL DEFAULT 'BD',
+            country char(2) NOT NULL DEFAULT 'GB',
             status varchar(20) NOT NULL DEFAULT 'pending',
             status_note text NULL,
             user_id bigint(20) unsigned NOT NULL DEFAULT 0,

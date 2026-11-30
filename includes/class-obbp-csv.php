@@ -230,7 +230,7 @@ final class OBBP_CSV
         if (!$currency) {
             $currency = $price_list && !empty($price_list['currency'])
                 ? strtoupper($price_list['currency'])
-                : strtoupper((string) ($settings['default_currency'] ?? 'BDT'));
+                : strtoupper((string) ($settings['default_currency'] ?? 'GBP'));
         }
         if (!preg_match('/^[A-Z0-9]{3,10}$/', $currency)) {
             return new WP_Error('obbp_row_invalid', __('The company currency is invalid.', 'obydullah-b2b-portal'));
@@ -238,7 +238,7 @@ final class OBBP_CSV
         if ($price_list && !empty($price_list['currency']) && strtoupper($price_list['currency']) !== $currency) {
             return new WP_Error('obbp_currency_mismatch', __('The company currency must match the selected price list currency.', 'obydullah-b2b-portal'));
         }
-        $country = strtoupper(sanitize_text_field($row['country'] ?? ($settings['default_country'] ?? 'BD')));
+        $country = strtoupper(sanitize_text_field($row['country'] ?? ($settings['default_country'] ?? 'GB')));
         if (!preg_match('/^[A-Z]{2}$/', $country)) {
             return new WP_Error('obbp_row_invalid', __('The company country code is invalid.', 'obydullah-b2b-portal'));
         }

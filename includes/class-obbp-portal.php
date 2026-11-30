@@ -510,7 +510,7 @@ final class OBBP_Portal
         $currency = $currency ?: get_option(OBBP_OPTION_SETTINGS, [])['default_currency'] ?? '';
         if (!$currency) {
             $settings = get_option(OBBP_OPTION_SETTINGS, []);
-            $currency = $settings['default_currency'] ?? 'BDT';
+            $currency = $settings['default_currency'] ?? 'GBP';
         }
         return strtoupper($currency) . ' ' . number_format_i18n($value, 2);
     }

@@ -221,7 +221,7 @@ final class OBBP_Catalog
     public static function default_currency()
     {
         $settings = get_option(OBBP_OPTION_SETTINGS, []);
-        return $settings['default_currency'] ?? 'BDT';
+        return $settings['default_currency'] ?? 'GBP';
     }
 
     private static function parse_attributes($text)

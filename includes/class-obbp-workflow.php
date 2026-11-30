@@ -1205,7 +1205,7 @@ final class OBBP_Workflow
             return strtoupper($company['currency']);
         }
         $settings = get_option(OBBP_OPTION_SETTINGS, []);
-        return strtoupper($settings['default_currency'] ?? 'BDT');
+        return strtoupper($settings['default_currency'] ?? 'GBP');
     }
 
     public static function formatted_address($company)

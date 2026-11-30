@@ -2,14 +2,14 @@
 # This file is distributed under the GPL v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Obydullah B2B Portal 1.0.0\n"
+"Project-Id-Version: Obydullah B2B Portal 1.0.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/obydullah-b2b-portal\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-10-13T11:04:52+00:00\n"
+"POT-Creation-Date: 2026-11-29T23:24:27+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: obydullah-b2b-portal\n"
@@ -34,941 +34,1984 @@ msgstr ""
 msgid "https://obydullah.com"
 msgstr ""
 
-#: includes/class-obbp-activator.php:11
+#: includes/class-obbp-activator.php:16
 msgid "The B2B Portal database schema could not be installed."
 msgstr ""
 
-#: includes/class-obbp-admin.php:19
-#: includes/class-obbp-portal.php:51
+#: includes/class-obbp-admin.php:26
+#: includes/class-obbp-portal.php:56
 msgid "B2B Portal"
 msgstr ""
 
-#: includes/class-obbp-admin.php:20
+#: includes/class-obbp-admin.php:27
 msgid "Dashboard"
 msgstr ""
 
-#: includes/class-obbp-admin.php:21
-#: includes/class-obbp-admin.php:242
-#: includes/class-obbp-admin.php:265
-#: includes/class-obbp-csv.php:17
+#: includes/class-obbp-admin.php:28
+#: includes/class-obbp-admin.php:266
+#: includes/class-obbp-admin.php:289
+#: includes/class-obbp-csv.php:22
 msgid "Companies"
 msgstr ""
 
-#: includes/class-obbp-admin.php:22
-#: includes/class-obbp-csv.php:17
-#: includes/class-obbp-portal.php:75
+#: includes/class-obbp-admin.php:29
+#: includes/class-obbp-csv.php:22
+#: includes/class-obbp-portal.php:80
 msgid "Catalog"
 msgstr ""
 
-#: includes/class-obbp-admin.php:23
-#: includes/class-obbp-admin.php:344
-#: includes/class-obbp-admin.php:356
+#: includes/class-obbp-admin.php:30
+#: includes/class-obbp-catalog.php:42
+msgid "Product Categories"
+msgstr ""
+
+#: includes/class-obbp-admin.php:31
+#: includes/class-obbp-catalog.php:56
+msgid "Product Tags"
+msgstr ""
+
+#: includes/class-obbp-admin.php:32
+#: includes/class-obbp-admin.php:368
+#: includes/class-obbp-admin.php:380
 msgid "Price Lists"
 msgstr ""
 
-#: includes/class-obbp-admin.php:24
-#: includes/class-obbp-admin.php:377
-#: includes/class-obbp-admin.php:393
-#: includes/class-obbp-csv.php:17
-#: includes/class-obbp-portal.php:75
+#: includes/class-obbp-admin.php:33
+#: includes/class-obbp-admin.php:401
+#: includes/class-obbp-admin.php:417
+#: includes/class-obbp-csv.php:22
+#: includes/class-obbp-portal.php:80
 msgid "RFQs"
 msgstr ""
 
-#: includes/class-obbp-admin.php:25
-#: includes/class-obbp-admin.php:394
-#: includes/class-obbp-admin.php:409
-#: includes/class-obbp-admin.php:426
-#: includes/class-obbp-portal.php:75
-#: includes/class-obbp-portal.php:320
+#: includes/class-obbp-admin.php:34
+#: includes/class-obbp-admin.php:418
+#: includes/class-obbp-admin.php:433
+#: includes/class-obbp-admin.php:450
+#: includes/class-obbp-portal.php:80
+#: includes/class-obbp-portal.php:321
 msgid "Quotes"
 msgstr ""
 
-#: includes/class-obbp-admin.php:26
-#: includes/class-obbp-admin.php:445
-#: includes/class-obbp-admin.php:461
-#: includes/class-obbp-portal.php:75
+#: includes/class-obbp-admin.php:35
+#: includes/class-obbp-admin.php:469
+#: includes/class-obbp-admin.php:485
+#: includes/class-obbp-portal.php:80
 msgid "Purchase Orders"
 msgstr ""
 
-#: includes/class-obbp-admin.php:27
-#: includes/class-obbp-admin.php:488
+#: includes/class-obbp-admin.php:36
+#: includes/class-obbp-admin.php:512
 msgid "Activity Log"
 msgstr ""
 
-#: includes/class-obbp-admin.php:28
+#: includes/class-obbp-admin.php:37
 msgid "Import / Export"
 msgstr ""
 
-#: includes/class-obbp-admin.php:29
+#: includes/class-obbp-admin.php:38
 msgid "Settings"
 msgstr ""
 
-#: includes/class-obbp-admin.php:72
-#: includes/class-obbp-admin.php:100
-#: includes/class-obbp-admin.php:139
-#: includes/class-obbp-admin.php:553
-#: includes/class-obbp-admin.php:641
-#: includes/class-obbp-admin.php:738
-#: includes/class-obbp-admin.php:749
-#: includes/class-obbp-admin.php:828
-#: includes/class-obbp-admin.php:912
-#: includes/class-obbp-portal.php:49
-#: includes/class-obbp-portal.php:109
-#: includes/class-obbp-portal.php:133
-#: includes/class-obbp-portal.php:150
-#: includes/class-obbp-portal.php:201
-#: includes/class-obbp-portal.php:260
-#: includes/class-obbp-portal.php:329
-#: includes/class-obbp-portal.php:454
-#: includes/class-obbp-portal.php:464
-#: includes/class-obbp-portal.php:480
-#: includes/class-obbp-portal.php:489
-#: includes/class-obbp-portal.php:542
+#: includes/class-obbp-admin.php:102
+#: includes/class-obbp-admin.php:130
+#: includes/class-obbp-admin.php:169
+#: includes/class-obbp-admin.php:616
+#: includes/class-obbp-admin.php:705
+#: includes/class-obbp-admin.php:804
+#: includes/class-obbp-admin.php:815
+#: includes/class-obbp-admin.php:895
+#: includes/class-obbp-admin.php:980
+#: includes/class-obbp-portal.php:54
+#: includes/class-obbp-portal.php:114
+#: includes/class-obbp-portal.php:138
+#: includes/class-obbp-portal.php:155
+#: includes/class-obbp-portal.php:206
+#: includes/class-obbp-portal.php:265
+#: includes/class-obbp-portal.php:330
+#: includes/class-obbp-portal.php:455
+#: includes/class-obbp-portal.php:465
+#: includes/class-obbp-portal.php:481
+#: includes/class-obbp-portal.php:490
+#: includes/class-obbp-portal.php:543
 msgid "Security check failed."
 msgstr ""
 
-#: includes/class-obbp-admin.php:119
-#: includes/class-obbp-admin.php:556
-#: includes/class-obbp-admin.php:644
-#: includes/class-obbp-admin.php:741
-#: includes/class-obbp-admin.php:752
-#: includes/class-obbp-admin.php:831
-#: includes/class-obbp-admin.php:915
-#: includes/class-obbp-portal.php:165
+#: includes/class-obbp-admin.php:149
+#: includes/class-obbp-admin.php:619
+#: includes/class-obbp-admin.php:708
+#: includes/class-obbp-admin.php:807
+#: includes/class-obbp-admin.php:818
+#: includes/class-obbp-admin.php:898
+#: includes/class-obbp-admin.php:983
+#: includes/class-obbp-portal.php:170
 msgid "You are not allowed to perform this action."
 msgstr ""
 
-#: includes/class-obbp-admin.php:127
-#: includes/class-obbp-portal.php:173
+#: includes/class-obbp-admin.php:157
+#: includes/class-obbp-portal.php:178
 msgid "Changes saved."
 msgstr ""
 
-#: includes/class-obbp-admin.php:156
+#: includes/class-obbp-admin.php:186
 msgid "Draft quote created."
 msgstr ""
 
-#: includes/class-obbp-admin.php:170
+#: includes/class-obbp-admin.php:200
 msgid "Roles and capabilities synchronized."
 msgstr ""
 
-#: includes/class-obbp-admin.php:172
-#: includes/class-obbp-portal.php:231
+#: includes/class-obbp-admin.php:202
+#: includes/class-obbp-portal.php:236
 msgid "Unknown action."
 msgstr ""
 
-#: includes/class-obbp-admin.php:206
-msgid "Pending companies"
-msgstr ""
-
-#: includes/class-obbp-admin.php:207
-msgid "RFQs awaiting quote"
-msgstr ""
-
-#: includes/class-obbp-admin.php:208
-msgid "Quotes awaiting response"
-msgstr ""
-
-#: includes/class-obbp-admin.php:209
-msgid "Open purchase orders"
-msgstr ""
-
-#: includes/class-obbp-admin.php:213
+#: includes/class-obbp-admin.php:237
 msgid "B2B Portal Dashboard"
 msgstr ""
 
-#: includes/class-obbp-admin.php:219
+#: includes/class-obbp-admin.php:243
 msgid "Recent activity"
 msgstr ""
 
-#: includes/class-obbp-admin.php:242
 #: includes/class-obbp-admin.php:266
+#: includes/class-obbp-admin.php:290
 msgid "Add Company"
 msgstr ""
 
-#: includes/class-obbp-admin.php:243
-#: includes/class-obbp-admin.php:377
+#: includes/class-obbp-admin.php:267
+#: includes/class-obbp-admin.php:401
 msgid "All statuses"
 msgstr ""
 
-#: includes/class-obbp-admin.php:243
-#: includes/class-obbp-portal.php:335
+#: includes/class-obbp-admin.php:267
+#: includes/class-obbp-portal.php:336
 msgid "Search"
 msgstr ""
 
-#: includes/class-obbp-admin.php:243
-#: includes/class-obbp-admin.php:377
-#: includes/class-obbp-admin.php:499
+#: includes/class-obbp-admin.php:267
+#: includes/class-obbp-admin.php:401
+#: includes/class-obbp-admin.php:523
 msgid "Filter"
 msgstr ""
 
-#: includes/class-obbp-admin.php:244
-#: includes/class-obbp-admin.php:377
-#: includes/class-obbp-admin.php:409
-#: includes/class-obbp-admin.php:445
+#: includes/class-obbp-admin.php:268
+#: includes/class-obbp-admin.php:401
+#: includes/class-obbp-admin.php:433
+#: includes/class-obbp-admin.php:469
 msgid "Company"
 msgstr ""
 
-#: includes/class-obbp-admin.php:244
-#: includes/class-obbp-admin.php:284
-#: includes/class-obbp-admin.php:328
-#: includes/class-obbp-admin.php:329
-#: includes/class-obbp-admin.php:540
+#: includes/class-obbp-admin.php:268
+#: includes/class-obbp-admin.php:308
+#: includes/class-obbp-admin.php:352
+#: includes/class-obbp-admin.php:353
+#: includes/class-obbp-admin.php:609
 msgid "Email"
 msgstr ""
 
-#: includes/class-obbp-admin.php:244
-#: includes/class-obbp-admin.php:377
-#: includes/class-obbp-admin.php:409
-#: includes/class-obbp-admin.php:445
-#: includes/class-obbp-portal.php:352
-#: includes/class-obbp-portal.php:380
-#: includes/class-obbp-portal.php:407
+#: includes/class-obbp-admin.php:268
+#: includes/class-obbp-admin.php:401
+#: includes/class-obbp-admin.php:433
+#: includes/class-obbp-admin.php:469
+#: includes/class-obbp-portal.php:353
+#: includes/class-obbp-portal.php:381
+#: includes/class-obbp-portal.php:408
 msgid "Status"
 msgstr ""
 
-#: includes/class-obbp-admin.php:244
 #: includes/class-obbp-admin.php:268
-#: includes/class-obbp-admin.php:328
+#: includes/class-obbp-admin.php:292
+#: includes/class-obbp-admin.php:352
 msgid "Contacts"
 msgstr ""
 
-#: includes/class-obbp-admin.php:244
+#: includes/class-obbp-admin.php:268
 msgid "Created"
 msgstr ""
 
-#: includes/class-obbp-admin.php:245
+#: includes/class-obbp-admin.php:269
 msgid "No companies found."
 msgstr ""
 
-#: includes/class-obbp-admin.php:268
+#: includes/class-obbp-admin.php:292
 msgid "Details"
 msgstr ""
 
-#: includes/class-obbp-admin.php:283
+#: includes/class-obbp-admin.php:307
 msgid "Company name"
 msgstr ""
 
-#: includes/class-obbp-admin.php:285
-#: includes/class-obbp-admin.php:329
+#: includes/class-obbp-admin.php:309
+#: includes/class-obbp-admin.php:353
 msgid "Phone"
 msgstr ""
 
-#: includes/class-obbp-admin.php:286
+#: includes/class-obbp-admin.php:310
 msgid "Website"
 msgstr ""
 
-#: includes/class-obbp-admin.php:287
+#: includes/class-obbp-admin.php:311
 msgid "Tax ID"
 msgstr ""
 
-#: includes/class-obbp-admin.php:288
+#: includes/class-obbp-admin.php:312
 msgid "Address line 1"
 msgstr ""
 
-#: includes/class-obbp-admin.php:289
+#: includes/class-obbp-admin.php:313
 msgid "Address line 2"
 msgstr ""
 
-#: includes/class-obbp-admin.php:290
+#: includes/class-obbp-admin.php:314
 msgid "City"
 msgstr ""
 
-#: includes/class-obbp-admin.php:291
+#: includes/class-obbp-admin.php:315
 msgid "State"
 msgstr ""
 
-#: includes/class-obbp-admin.php:292
+#: includes/class-obbp-admin.php:316
 msgid "Postcode"
 msgstr ""
 
-#: includes/class-obbp-admin.php:293
+#: includes/class-obbp-admin.php:317
 msgid "Country"
 msgstr ""
 
-#: includes/class-obbp-admin.php:294
+#: includes/class-obbp-admin.php:318
 msgid "Price list"
 msgstr ""
 
-#: includes/class-obbp-admin.php:294
+#: includes/class-obbp-admin.php:318
 msgid "Use default list"
 msgstr ""
 
-#: includes/class-obbp-admin.php:295
-#: includes/class-obbp-admin.php:344
-#: includes/class-obbp-admin.php:357
+#: includes/class-obbp-admin.php:319
+#: includes/class-obbp-admin.php:368
+#: includes/class-obbp-admin.php:381
 msgid "Currency"
 msgstr ""
 
-#: includes/class-obbp-admin.php:296
+#: includes/class-obbp-admin.php:320
 msgid "Credit limit"
 msgstr ""
 
-#: includes/class-obbp-admin.php:297
-#: includes/class-obbp-admin.php:427
+#: includes/class-obbp-admin.php:321
+#: includes/class-obbp-admin.php:451
 msgid "Payment terms"
 msgstr ""
 
-#: includes/class-obbp-admin.php:298
+#: includes/class-obbp-admin.php:322
 msgid "Email notifications"
 msgstr ""
 
-#: includes/class-obbp-admin.php:298
+#: includes/class-obbp-admin.php:322
 msgid "Send portal notifications"
 msgstr ""
 
-#: includes/class-obbp-admin.php:300
+#: includes/class-obbp-admin.php:324
 msgid "Update Company"
 msgstr ""
 
-#: includes/class-obbp-admin.php:300
+#: includes/class-obbp-admin.php:324
 msgid "Create Company"
 msgstr ""
 
-#: includes/class-obbp-admin.php:311
+#: includes/class-obbp-admin.php:335
 msgid "Approval"
 msgstr ""
 
-#: includes/class-obbp-admin.php:313
+#: includes/class-obbp-admin.php:337
 msgid "Required for rejection or suspension"
 msgstr ""
 
-#: includes/class-obbp-admin.php:314
+#: includes/class-obbp-admin.php:338
 msgid "Suspend"
 msgstr ""
 
-#: includes/class-obbp-admin.php:314
+#: includes/class-obbp-admin.php:338
 msgid "Approve"
 msgstr ""
 
-#: includes/class-obbp-admin.php:314
-#: includes/class-obbp-admin.php:394
+#: includes/class-obbp-admin.php:338
+#: includes/class-obbp-admin.php:418
 msgid "Reject"
 msgstr ""
 
-#: includes/class-obbp-admin.php:328
-#: includes/class-obbp-admin.php:344
-#: includes/class-obbp-admin.php:357
+#: includes/class-obbp-admin.php:352
+#: includes/class-obbp-admin.php:368
+#: includes/class-obbp-admin.php:381
 msgid "Name"
 msgstr ""
 
-#: includes/class-obbp-admin.php:328
+#: includes/class-obbp-admin.php:352
 msgid "Primary"
 msgstr ""
 
-#: includes/class-obbp-admin.php:328
+#: includes/class-obbp-admin.php:352
 msgid "Can Approve"
 msgstr ""
 
-#: includes/class-obbp-admin.php:328
+#: includes/class-obbp-admin.php:352
 msgid "User"
 msgstr ""
 
-#: includes/class-obbp-admin.php:328
+#: includes/class-obbp-admin.php:352
 #: includes/class-obbp-catalog.php:22
 msgid "Edit"
 msgstr ""
 
-#: includes/class-obbp-admin.php:329
+#: includes/class-obbp-admin.php:353
 msgid "Edit Contact"
 msgstr ""
 
-#: includes/class-obbp-admin.php:329
+#: includes/class-obbp-admin.php:353
 msgid "Add Contact"
 msgstr ""
 
-#: includes/class-obbp-admin.php:329
+#: includes/class-obbp-admin.php:353
 msgid "Full name"
 msgstr ""
 
-#: includes/class-obbp-admin.php:329
+#: includes/class-obbp-admin.php:353
 msgid "Job title"
 msgstr ""
 
-#: includes/class-obbp-admin.php:329
+#: includes/class-obbp-admin.php:353
 msgid "Portal user"
 msgstr ""
 
-#: includes/class-obbp-admin.php:329
+#: includes/class-obbp-admin.php:353
 msgid "&mdash; Not linked &mdash;"
 msgstr ""
 
-#: includes/class-obbp-admin.php:329
+#: includes/class-obbp-admin.php:353
 msgid "Link an existing WordPress user to grant portal access. Create users under Users &rarr; Add New; the plugin never creates accounts."
 msgstr ""
 
-#: includes/class-obbp-admin.php:329
+#: includes/class-obbp-admin.php:353
 msgid "Permissions"
 msgstr ""
 
-#: includes/class-obbp-admin.php:329
+#: includes/class-obbp-admin.php:353
 msgid "Primary contact"
 msgstr ""
 
-#: includes/class-obbp-admin.php:329
+#: includes/class-obbp-admin.php:353
 msgid "Can accept or reject quotes"
 msgstr ""
 
-#: includes/class-obbp-admin.php:329
-#: includes/class-obbp-admin.php:344
-#: includes/class-obbp-admin.php:357
+#: includes/class-obbp-admin.php:353
+#: includes/class-obbp-admin.php:368
+#: includes/class-obbp-admin.php:381
 msgid "Active"
 msgstr ""
 
-#: includes/class-obbp-admin.php:329
+#: includes/class-obbp-admin.php:353
 msgid "Update Contact"
 msgstr ""
 
-#: includes/class-obbp-admin.php:344
-#: includes/class-obbp-admin.php:356
+#: includes/class-obbp-admin.php:368
+#: includes/class-obbp-admin.php:380
 msgid "Add Price List"
 msgstr ""
 
-#: includes/class-obbp-admin.php:344
+#: includes/class-obbp-admin.php:368
 msgid "Default"
 msgstr ""
 
-#: includes/class-obbp-admin.php:344
+#: includes/class-obbp-admin.php:368
 msgid "Valid"
 msgstr ""
 
-#: includes/class-obbp-admin.php:357
+#: includes/class-obbp-admin.php:381
 msgid "Description"
 msgstr ""
 
-#: includes/class-obbp-admin.php:357
+#: includes/class-obbp-admin.php:381
 msgid "Options"
 msgstr ""
 
-#: includes/class-obbp-admin.php:357
+#: includes/class-obbp-admin.php:381
 msgid "Default list"
 msgstr ""
 
-#: includes/class-obbp-admin.php:357
+#: includes/class-obbp-admin.php:381
 msgid "Valid from"
 msgstr ""
 
-#: includes/class-obbp-admin.php:357
+#: includes/class-obbp-admin.php:381
 msgid "Valid to"
 msgstr ""
 
-#: includes/class-obbp-admin.php:357
+#: includes/class-obbp-admin.php:381
 msgid "Update Price List"
 msgstr ""
 
-#: includes/class-obbp-admin.php:357
+#: includes/class-obbp-admin.php:381
 msgid "Create Price List"
 msgstr ""
 
-#: includes/class-obbp-admin.php:358
+#: includes/class-obbp-admin.php:382
 msgid "Catalog Prices"
 msgstr ""
 
-#: includes/class-obbp-admin.php:358
+#: includes/class-obbp-admin.php:382
 msgid "Create catalog products before adding prices."
 msgstr ""
 
-#: includes/class-obbp-admin.php:358
-#: includes/class-obbp-admin.php:393
-#: includes/class-obbp-admin.php:427
-#: includes/class-obbp-admin.php:463
-#: includes/class-obbp-admin.php:942
+#: includes/class-obbp-admin.php:382
+#: includes/class-obbp-admin.php:417
+#: includes/class-obbp-admin.php:451
+#: includes/class-obbp-admin.php:487
+#: includes/class-obbp-admin.php:1011
 msgid "Product"
 msgstr ""
 
-#: includes/class-obbp-admin.php:358
-#: includes/class-obbp-admin.php:427
-#: includes/class-obbp-admin.php:463
-#: includes/class-obbp-admin.php:942
-#: includes/class-obbp-portal.php:397
-#: includes/class-obbp-portal.php:421
+#: includes/class-obbp-admin.php:382
+#: includes/class-obbp-admin.php:451
+#: includes/class-obbp-admin.php:487
+#: includes/class-obbp-admin.php:1011
+#: includes/class-obbp-portal.php:398
+#: includes/class-obbp-portal.php:422
 msgid "Unit price"
 msgstr ""
 
-#: includes/class-obbp-admin.php:358
+#: includes/class-obbp-admin.php:382
 msgid "Min qty"
 msgstr ""
 
-#: includes/class-obbp-admin.php:358
+#: includes/class-obbp-admin.php:382
 msgid "Step"
 msgstr ""
 
-#: includes/class-obbp-admin.php:358
+#: includes/class-obbp-admin.php:382
 msgid "Lead days"
 msgstr ""
 
-#: includes/class-obbp-admin.php:358
-#: includes/class-obbp-admin.php:393
-#: includes/class-obbp-admin.php:427
-#: includes/class-obbp-portal.php:336
-#: includes/class-obbp-portal.php:369
+#: includes/class-obbp-admin.php:382
+#: includes/class-obbp-admin.php:417
+#: includes/class-obbp-admin.php:451
+#: includes/class-obbp-portal.php:337
+#: includes/class-obbp-portal.php:370
 msgid "Note"
 msgstr ""
 
-#: includes/class-obbp-admin.php:358
-#: includes/class-obbp-admin.php:427
+#: includes/class-obbp-admin.php:382
+#: includes/class-obbp-admin.php:451
 msgid "Select product"
 msgstr ""
 
-#: includes/class-obbp-admin.php:358
+#: includes/class-obbp-admin.php:382
 msgid "Save Prices"
 msgstr ""
 
-#: includes/class-obbp-admin.php:377
-#: includes/class-obbp-admin.php:523
-#: includes/class-obbp-portal.php:352
-#: includes/class-obbp-portal.php:380
+#: includes/class-obbp-admin.php:401
+#: includes/class-obbp-admin.php:547
+#: includes/class-obbp-portal.php:353
+#: includes/class-obbp-portal.php:381
 msgid "RFQ"
 msgstr ""
 
-#: includes/class-obbp-admin.php:377
-#: includes/class-obbp-admin.php:393
-#: includes/class-obbp-admin.php:427
-#: includes/class-obbp-portal.php:352
+#: includes/class-obbp-admin.php:401
+#: includes/class-obbp-admin.php:417
+#: includes/class-obbp-admin.php:451
+#: includes/class-obbp-portal.php:353
 msgid "Items"
 msgstr ""
 
-#: includes/class-obbp-admin.php:377
-#: includes/class-obbp-portal.php:352
-#: includes/class-obbp-portal.php:397
+#: includes/class-obbp-admin.php:401
+#: includes/class-obbp-portal.php:353
+#: includes/class-obbp-portal.php:398
 msgid "Delivery"
 msgstr ""
 
-#: includes/class-obbp-admin.php:377
-#: includes/class-obbp-repository.php:625
+#: includes/class-obbp-admin.php:401
+#: includes/class-obbp-repository.php:826
 msgid "Submitted"
 msgstr ""
 
-#: includes/class-obbp-admin.php:393
-#: includes/class-obbp-admin.php:427
+#: includes/class-obbp-admin.php:417
+#: includes/class-obbp-admin.php:451
 msgid "Customer notes"
 msgstr ""
 
-#: includes/class-obbp-admin.php:393
-#: includes/class-obbp-admin.php:463
-#: includes/class-obbp-admin.php:942
-#: includes/class-obbp-portal.php:336
-#: includes/class-obbp-portal.php:369
-#: includes/class-obbp-portal.php:397
-#: includes/class-obbp-portal.php:421
+#: includes/class-obbp-admin.php:417
+#: includes/class-obbp-admin.php:487
+#: includes/class-obbp-admin.php:1011
+#: includes/class-obbp-portal.php:337
+#: includes/class-obbp-portal.php:370
+#: includes/class-obbp-portal.php:398
+#: includes/class-obbp-portal.php:422
 msgid "Quantity"
 msgstr ""
 
-#: includes/class-obbp-admin.php:394
+#: includes/class-obbp-admin.php:418
 msgid "Workflow"
 msgstr ""
 
-#: includes/class-obbp-admin.php:394
+#: includes/class-obbp-admin.php:418
 msgid "Create Quote"
 msgstr ""
 
-#: includes/class-obbp-admin.php:394
+#: includes/class-obbp-admin.php:418
 msgid "Reason"
 msgstr ""
 
-#: includes/class-obbp-admin.php:394
+#: includes/class-obbp-admin.php:418
 msgid "Start Review"
 msgstr ""
 
-#: includes/class-obbp-admin.php:394
+#: includes/class-obbp-admin.php:418
 msgid "Close"
 msgstr ""
 
-#: includes/class-obbp-admin.php:409
-#: includes/class-obbp-portal.php:380
-#: includes/class-obbp-portal.php:407
+#: includes/class-obbp-admin.php:433
+#: includes/class-obbp-portal.php:381
+#: includes/class-obbp-portal.php:408
 msgid "Quote"
 msgstr ""
 
-#: includes/class-obbp-admin.php:409
-#: includes/class-obbp-admin.php:429
-#: includes/class-obbp-admin.php:445
-#: includes/class-obbp-admin.php:463
-#: includes/class-obbp-admin.php:942
-#: includes/class-obbp-portal.php:380
-#: includes/class-obbp-portal.php:397
-#: includes/class-obbp-portal.php:407
-#: includes/class-obbp-portal.php:421
+#: includes/class-obbp-admin.php:433
+#: includes/class-obbp-admin.php:453
+#: includes/class-obbp-admin.php:469
+#: includes/class-obbp-admin.php:487
+#: includes/class-obbp-admin.php:1011
+#: includes/class-obbp-portal.php:381
+#: includes/class-obbp-portal.php:398
+#: includes/class-obbp-portal.php:408
+#: includes/class-obbp-portal.php:422
 msgid "Total"
 msgstr ""
 
-#: includes/class-obbp-admin.php:409
-#: includes/class-obbp-admin.php:427
-#: includes/class-obbp-portal.php:380
-#: includes/class-obbp-portal.php:396
+#: includes/class-obbp-admin.php:433
+#: includes/class-obbp-admin.php:451
+#: includes/class-obbp-portal.php:381
+#: includes/class-obbp-portal.php:397
 msgid "Valid until"
 msgstr ""
 
-#: includes/class-obbp-admin.php:427
+#: includes/class-obbp-admin.php:451
 msgid "Quote Details"
 msgstr ""
 
-#: includes/class-obbp-admin.php:427
+#: includes/class-obbp-admin.php:451
 msgid "Issue date"
 msgstr ""
 
-#: includes/class-obbp-admin.php:427
+#: includes/class-obbp-admin.php:451
 msgid "Discount type"
 msgstr ""
 
-#: includes/class-obbp-admin.php:427
+#: includes/class-obbp-admin.php:451
 msgid "None"
 msgstr ""
 
-#: includes/class-obbp-admin.php:427
+#: includes/class-obbp-admin.php:451
 msgid "Fixed"
 msgstr ""
 
-#: includes/class-obbp-admin.php:427
+#: includes/class-obbp-admin.php:451
 msgid "Percent"
 msgstr ""
 
-#: includes/class-obbp-admin.php:427
-#: includes/class-obbp-admin.php:429
-#: includes/class-obbp-portal.php:397
+#: includes/class-obbp-admin.php:451
+#: includes/class-obbp-admin.php:453
+#: includes/class-obbp-portal.php:398
 msgid "Discount"
 msgstr ""
 
-#: includes/class-obbp-admin.php:427
+#: includes/class-obbp-admin.php:451
 msgid "Shipping"
 msgstr ""
 
-#: includes/class-obbp-admin.php:427
+#: includes/class-obbp-admin.php:451
 msgid "Delivery terms"
 msgstr ""
 
-#: includes/class-obbp-admin.php:427
+#: includes/class-obbp-admin.php:451
 msgid "Internal notes"
 msgstr ""
 
-#: includes/class-obbp-admin.php:427
+#: includes/class-obbp-admin.php:451
 msgid "Qty"
 msgstr ""
 
-#: includes/class-obbp-admin.php:427
+#: includes/class-obbp-admin.php:451
 msgid "Tax %"
 msgstr ""
 
-#: includes/class-obbp-admin.php:427
+#: includes/class-obbp-admin.php:451
 msgid "Lead"
 msgstr ""
 
-#: includes/class-obbp-admin.php:427
+#: includes/class-obbp-admin.php:451
 msgid "Save Quote"
 msgstr ""
 
-#: includes/class-obbp-admin.php:428
+#: includes/class-obbp-admin.php:452
 msgid "Send Quote to Customer"
 msgstr ""
 
-#: includes/class-obbp-admin.php:429
+#: includes/class-obbp-admin.php:453
 msgid "Quote Summary"
 msgstr ""
 
-#: includes/class-obbp-admin.php:429
-#: includes/class-obbp-portal.php:397
+#: includes/class-obbp-admin.php:453
+#: includes/class-obbp-portal.php:398
 msgid "Subtotal"
 msgstr ""
 
-#: includes/class-obbp-admin.php:429
-#: includes/class-obbp-admin.php:942
-#: includes/class-obbp-portal.php:397
+#: includes/class-obbp-admin.php:453
+#: includes/class-obbp-admin.php:1011
+#: includes/class-obbp-portal.php:398
 msgid "Tax"
 msgstr ""
 
-#: includes/class-obbp-admin.php:445
-#: includes/class-obbp-admin.php:523
-#: includes/class-obbp-portal.php:407
+#: includes/class-obbp-admin.php:469
+#: includes/class-obbp-admin.php:547
+#: includes/class-obbp-portal.php:408
 msgid "PO"
 msgstr ""
 
-#: includes/class-obbp-admin.php:445
-#: includes/class-obbp-portal.php:407
+#: includes/class-obbp-admin.php:469
+#: includes/class-obbp-portal.php:408
 msgid "Promised ship"
 msgstr ""
 
-#: includes/class-obbp-admin.php:462
+#: includes/class-obbp-admin.php:486
 msgid "Advance Order"
 msgstr ""
 
-#: includes/class-obbp-admin.php:463
+#: includes/class-obbp-admin.php:487
 msgid "Order Items"
 msgstr ""
 
-#: includes/class-obbp-admin.php:492
+#: includes/class-obbp-admin.php:516
 msgid "All companies"
 msgstr ""
 
-#: includes/class-obbp-admin.php:495
+#: includes/class-obbp-admin.php:519
 msgid "All object types"
 msgstr ""
 
-#: includes/class-obbp-admin.php:496
+#: includes/class-obbp-admin.php:520
 msgid "All actions"
 msgstr ""
 
-#: includes/class-obbp-admin.php:497
+#: includes/class-obbp-admin.php:521
 msgid "All actors"
 msgstr ""
 
-#: includes/class-obbp-admin.php:498
+#: includes/class-obbp-admin.php:522
 msgid "Search message or user"
 msgstr ""
 
-#: includes/class-obbp-admin.php:500
+#: includes/class-obbp-admin.php:524
 msgid "Reset"
 msgstr ""
 
-#: includes/class-obbp-admin.php:523
+#: includes/class-obbp-admin.php:547
 msgid "CSV"
 msgstr ""
 
-#: includes/class-obbp-admin.php:540
+#: includes/class-obbp-admin.php:564
 msgid "B2B Portal Settings"
 msgstr ""
 
-#: includes/class-obbp-admin.php:540
+#: includes/class-obbp-admin.php:564
 msgid "Portal page"
 msgstr ""
 
-#: includes/class-obbp-admin.php:540
+#: includes/class-obbp-admin.php:564
 msgid "Select a page"
 msgstr ""
 
-#: includes/class-obbp-admin.php:540
+#: includes/class-obbp-admin.php:564
 msgid "The selected page should contain the [obbp_portal] shortcode."
 msgstr ""
 
-#: includes/class-obbp-admin.php:540
+#: includes/class-obbp-admin.php:568
+#: includes/class-obbp-admin.php:596
+msgid "Custom"
+msgstr ""
+
+#: includes/class-obbp-admin.php:572
 msgid "Default country"
 msgstr ""
 
-#: includes/class-obbp-admin.php:540
-msgid "Default currency"
-msgstr ""
-
-#: includes/class-obbp-admin.php:540
-msgid "Email sender name"
-msgstr ""
-
-#: includes/class-obbp-admin.php:540
-msgid "Enable portal emails"
-msgstr ""
-
-#: includes/class-obbp-admin.php:540
-msgid "Uninstall"
-msgstr ""
-
-#: includes/class-obbp-admin.php:540
-msgid "Delete all plugin data on uninstall"
-msgstr ""
-
-#: includes/class-obbp-admin.php:540
-msgid "Save Settings"
-msgstr ""
-
-#: includes/class-obbp-admin.php:540
-msgid "Synchronize Roles and Capabilities"
-msgstr ""
-
-#: includes/class-obbp-admin.php:562
-msgid "Company name and a valid email are required."
-msgstr ""
-
-#: includes/class-obbp-admin.php:567
-msgid "Another active company uses this email."
-msgstr ""
-
-#: includes/class-obbp-admin.php:574
-#: includes/class-obbp-csv.php:222
-msgid "Choose an active price list."
+#: includes/class-obbp-admin.php:579
+msgid "Used as the default country for new companies and catalog items."
 msgstr ""
 
 #: includes/class-obbp-admin.php:583
-#: includes/class-obbp-admin.php:779
-#: includes/class-obbp-admin.php:924
-msgid "Enter a valid currency code."
+msgid "BDT — Bangladeshi Taka"
+msgstr ""
+
+#: includes/class-obbp-admin.php:584
+msgid "USD — US Dollar"
+msgstr ""
+
+#: includes/class-obbp-admin.php:585
+msgid "EUR — Euro"
 msgstr ""
 
 #: includes/class-obbp-admin.php:586
-#: includes/class-obbp-csv.php:234
+msgid "GBP — British Pound"
+msgstr ""
+
+#: includes/class-obbp-admin.php:587
+msgid "INR — Indian Rupee"
+msgstr ""
+
+#: includes/class-obbp-admin.php:588
+msgid "AED — UAE Dirham"
+msgstr ""
+
+#: includes/class-obbp-admin.php:589
+msgid "SAR — Saudi Riyal"
+msgstr ""
+
+#: includes/class-obbp-admin.php:590
+msgid "CAD — Canadian Dollar"
+msgstr ""
+
+#: includes/class-obbp-admin.php:591
+msgid "AUD — Australian Dollar"
+msgstr ""
+
+#: includes/class-obbp-admin.php:592
+msgid "JPY — Japanese Yen"
+msgstr ""
+
+#: includes/class-obbp-admin.php:600
+msgid "Default currency"
+msgstr ""
+
+#: includes/class-obbp-admin.php:607
+msgid "Used when a company or catalog item does not define its own currency."
+msgstr ""
+
+#: includes/class-obbp-admin.php:609
+msgid "Email sender name"
+msgstr ""
+
+#: includes/class-obbp-admin.php:609
+msgid "Enable portal emails"
+msgstr ""
+
+#: includes/class-obbp-admin.php:609
+msgid "Uninstall"
+msgstr ""
+
+#: includes/class-obbp-admin.php:609
+msgid "Delete all plugin data on uninstall"
+msgstr ""
+
+#: includes/class-obbp-admin.php:609
+msgid "Save Settings"
+msgstr ""
+
+#: includes/class-obbp-admin.php:609
+msgid "Synchronize Roles and Capabilities"
+msgstr ""
+
+#: includes/class-obbp-admin.php:625
+msgid "Company name and a valid email are required."
+msgstr ""
+
+#: includes/class-obbp-admin.php:630
+msgid "Another active company uses this email."
+msgstr ""
+
+#: includes/class-obbp-admin.php:637
+#: includes/class-obbp-csv.php:227
+msgid "Choose an active price list."
+msgstr ""
+
+#: includes/class-obbp-admin.php:646
+#: includes/class-obbp-admin.php:845
+#: includes/class-obbp-admin.php:992
+msgid "Enter a valid currency code."
+msgstr ""
+
+#: includes/class-obbp-admin.php:649
+#: includes/class-obbp-csv.php:239
 msgid "The company currency must match the selected price list currency."
 msgstr ""
 
-#: includes/class-obbp-admin.php:616
-#: includes/class-obbp-admin.php:650
-#: includes/class-obbp-admin.php:669
-#: includes/class-obbp-workflow.php:13
-#: includes/class-obbp-workflow.php:135
-#: includes/class-obbp-workflow.php:333
-#: includes/class-obbp-workflow.php:782
+#: includes/class-obbp-admin.php:679
+#: includes/class-obbp-admin.php:714
+#: includes/class-obbp-admin.php:733
+#: includes/class-obbp-workflow.php:18
+#: includes/class-obbp-workflow.php:141
+#: includes/class-obbp-workflow.php:339
+#: includes/class-obbp-workflow.php:788
 msgid "Company not found."
 msgstr ""
 
-#: includes/class-obbp-admin.php:624
-#: includes/class-obbp-workflow.php:66
+#: includes/class-obbp-admin.php:687
+#: includes/class-obbp-workflow.php:71
 msgid "The company could not be updated."
 msgstr ""
 
-#: includes/class-obbp-admin.php:627
+#: includes/class-obbp-admin.php:691
 msgid "Company updated."
 msgstr ""
 
-#: includes/class-obbp-admin.php:632
+#: includes/class-obbp-admin.php:696
 msgid "The company could not be created."
 msgstr ""
 
-#: includes/class-obbp-admin.php:635
+#: includes/class-obbp-admin.php:699
 msgid "Company created."
 msgstr ""
 
-#: includes/class-obbp-admin.php:655
+#: includes/class-obbp-admin.php:719
 msgid "Contact name and a valid email are required."
 msgstr ""
 
-#: includes/class-obbp-admin.php:659
-#: includes/class-obbp-admin.php:675
+#: includes/class-obbp-admin.php:723
+#: includes/class-obbp-admin.php:739
 msgid "Contact not found."
 msgstr ""
 
-#: includes/class-obbp-admin.php:664
+#: includes/class-obbp-admin.php:728
 msgid "A primary contact must be active."
 msgstr ""
 
-#: includes/class-obbp-admin.php:682
+#: includes/class-obbp-admin.php:746
 msgid "Choose another active primary contact before changing this one."
 msgstr ""
 
-#: includes/class-obbp-admin.php:688
+#: includes/class-obbp-admin.php:752
 msgid "The selected WordPress user does not exist."
 msgstr ""
 
-#: includes/class-obbp-admin.php:695
+#: includes/class-obbp-admin.php:759
 msgid "That WordPress user is already linked to another company."
 msgstr ""
 
-#: includes/class-obbp-admin.php:703
+#: includes/class-obbp-admin.php:767
 msgid "The primary contact could not be updated."
 msgstr ""
 
-#: includes/class-obbp-admin.php:721
+#: includes/class-obbp-admin.php:785
 msgid "The contact could not be updated."
 msgstr ""
 
-#: includes/class-obbp-admin.php:727
+#: includes/class-obbp-admin.php:791
 msgid "The contact could not be saved."
 msgstr ""
 
-#: includes/class-obbp-admin.php:732
+#: includes/class-obbp-admin.php:798
 msgid "Contact saved."
 msgstr ""
 
-#: includes/class-obbp-admin.php:758
+#: includes/class-obbp-admin.php:824
 msgid "Price list name is required."
 msgstr ""
 
-#: includes/class-obbp-admin.php:762
-#: includes/class-obbp-admin.php:836
+#: includes/class-obbp-admin.php:828
+#: includes/class-obbp-admin.php:903
 msgid "Price list not found."
 msgstr ""
 
-#: includes/class-obbp-admin.php:770
+#: includes/class-obbp-admin.php:836
 msgid "Enter valid price list dates."
 msgstr ""
 
-#: includes/class-obbp-admin.php:775
+#: includes/class-obbp-admin.php:841
 msgid "The valid-from date must be before the valid-to date."
 msgstr ""
 
-#: includes/class-obbp-admin.php:784
-#: includes/class-obbp-csv.php:413
+#: includes/class-obbp-admin.php:850
+#: includes/class-obbp-csv.php:420
 msgid "A default price list must be active."
 msgstr ""
 
-#: includes/class-obbp-admin.php:804
-#: includes/class-obbp-csv.php:431
+#: includes/class-obbp-admin.php:870
+#: includes/class-obbp-csv.php:438
 msgid "The default price list could not be updated."
 msgstr ""
 
-#: includes/class-obbp-admin.php:811
-#: includes/class-obbp-admin.php:902
+#: includes/class-obbp-admin.php:877
+#: includes/class-obbp-admin.php:969
 msgid "The price list could not be updated."
 msgstr ""
 
-#: includes/class-obbp-admin.php:817
+#: includes/class-obbp-admin.php:883
 msgid "The price list could not be saved."
 msgstr ""
 
-#: includes/class-obbp-admin.php:822
+#: includes/class-obbp-admin.php:889
 msgid "Price list saved."
 msgstr ""
 
-#: includes/class-obbp-admin.php:862
+#: includes/class-obbp-admin.php:929
 msgid "A price list item refers to an invalid product."
 msgstr ""
 
-#: includes/class-obbp-admin.php:866
+#: includes/class-obbp-admin.php:933
 msgid "A product may appear only once in a price list."
 msgstr ""
 
-#: includes/class-obbp-admin.php:874
+#: includes/class-obbp-admin.php:941
 msgid "Enter valid nonnegative prices, minimum quantities, and quantity steps."
 msgstr ""
 
-#: includes/class-obbp-admin.php:890
+#: includes/class-obbp-admin.php:957
 msgid "A price list item could not be saved."
 msgstr ""
 
-#: includes/class-obbp-admin.php:906
+#: includes/class-obbp-admin.php:974
 msgid "Prices saved."
 msgstr ""
 
-#: includes/class-obbp-admin.php:921
+#: includes/class-obbp-admin.php:989
 msgid "Enter a two-letter country code."
 msgstr ""
 
-#: includes/class-obbp-admin.php:936
+#: includes/class-obbp-admin.php:1005
 msgid "Settings saved."
 msgstr ""
 
-#: includes/class-obbp-admin.php:949
+#: includes/class-obbp-admin.php:1018
 msgid "When"
 msgstr ""
 
-#: includes/class-obbp-admin.php:949
+#: includes/class-obbp-admin.php:1018
 msgid "Actor"
 msgstr ""
 
-#: includes/class-obbp-admin.php:949
+#: includes/class-obbp-admin.php:1018
 msgid "Object"
 msgstr ""
 
-#: includes/class-obbp-admin.php:949
+#: includes/class-obbp-admin.php:1018
 msgid "Action"
 msgstr ""
 
-#: includes/class-obbp-admin.php:949
+#: includes/class-obbp-admin.php:1018
 msgid "Message"
 msgstr ""
 
-#: includes/class-obbp-admin.php:949
+#: includes/class-obbp-admin.php:1018
 msgid "No activity found."
 msgstr ""
 
-#: includes/class-obbp-admin.php:984
+#: includes/class-obbp-admin.php:1025
+msgid "AD — Andorra"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1026
+msgid "AE — United Arab Emirates"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1027
+msgid "AF — Afghanistan"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1028
+msgid "AG — Antigua and Barbuda"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1029
+msgid "AI — Anguilla"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1030
+msgid "AL — Albania"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1031
+msgid "AM — Armenia"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1032
+msgid "AO — Angola"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1033
+msgid "AQ — Antarctica"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1034
+msgid "AR — Argentina"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1035
+msgid "AS — American Samoa"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1036
+msgid "AT — Austria"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1037
+msgid "AU — Australia"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1038
+msgid "AW — Aruba"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1039
+msgid "AX — Åland Islands"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1040
+msgid "AZ — Azerbaijan"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1041
+msgid "BA — Bosnia and Herzegovina"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1042
+msgid "BB — Barbados"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1043
+msgid "BD — Bangladesh"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1044
+msgid "BE — Belgium"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1045
+msgid "BF — Burkina Faso"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1046
+msgid "BG — Bulgaria"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1047
+msgid "BH — Bahrain"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1048
+msgid "BI — Burundi"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1049
+msgid "BJ — Benin"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1050
+msgid "BL — Saint Barthélemy"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1051
+msgid "BM — Bermuda"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1052
+msgid "BN — Brunei Darussalam"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1053
+msgid "BO — Bolivia"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1054
+msgid "BQ — Bonaire, Sint Eustatius and Saba"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1055
+msgid "BR — Brazil"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1056
+msgid "BS — Bahamas"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1057
+msgid "BT — Bhutan"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1058
+msgid "BV — Bouvet Island"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1059
+msgid "BW — Botswana"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1060
+msgid "BY — Belarus"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1061
+msgid "BZ — Belize"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1062
+msgid "CA — Canada"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1063
+msgid "CC — Cocos Islands"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1064
+msgid "CD — DR Congo"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1065
+msgid "CF — Central African Republic"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1066
+msgid "CG — Congo"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1067
+msgid "CH — Switzerland"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1068
+msgid "CI — Côte d’Ivoire"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1069
+msgid "CK — Cook Islands"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1070
+msgid "CL — Chile"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1071
+msgid "CM — Cameroon"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1072
+msgid "CN — China"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1073
+msgid "CO — Colombia"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1074
+msgid "CR — Costa Rica"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1075
+msgid "CU — Cuba"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1076
+msgid "CV — Cabo Verde"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1077
+msgid "CW — Curaçao"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1078
+msgid "CX — Christmas Island"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1079
+msgid "CY — Cyprus"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1080
+msgid "CZ — Czechia"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1081
+msgid "DE — Germany"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1082
+msgid "DJ — Djibouti"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1083
+msgid "DK — Denmark"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1084
+msgid "DM — Dominica"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1085
+msgid "DO — Dominican Republic"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1086
+msgid "DZ — Algeria"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1087
+msgid "EC — Ecuador"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1088
+msgid "EE — Estonia"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1089
+msgid "EG — Egypt"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1090
+msgid "EH — Western Sahara"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1091
+msgid "ER — Eritrea"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1092
+msgid "ES — Spain"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1093
+msgid "ET — Ethiopia"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1094
+msgid "FI — Finland"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1095
+msgid "FJ — Fiji"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1096
+msgid "FK — Falkland Islands"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1097
+msgid "FM — Micronesia"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1098
+msgid "FO — Faroe Islands"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1099
+msgid "FR — France"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1100
+msgid "GA — Gabon"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1101
+msgid "GB — United Kingdom"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1102
+msgid "GD — Grenada"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1103
+msgid "GE — Georgia"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1104
+msgid "GF — French Guiana"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1105
+msgid "GG — Guernsey"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1106
+msgid "GH — Ghana"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1107
+msgid "GI — Gibraltar"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1108
+msgid "GL — Greenland"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1109
+msgid "GM — Gambia"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1110
+msgid "GN — Guinea"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1111
+msgid "GP — Guadeloupe"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1112
+msgid "GQ — Equatorial Guinea"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1113
+msgid "GR — Greece"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1114
+msgid "GS — South Georgia and the South Sandwich Islands"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1115
+msgid "GT — Guatemala"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1116
+msgid "GU — Guam"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1117
+msgid "GW — Guinea-Bissau"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1118
+msgid "GY — Guyana"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1119
+msgid "HK — Hong Kong"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1120
+msgid "HM — Heard Island and McDonald Islands"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1121
+msgid "HN — Honduras"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1122
+msgid "HR — Croatia"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1123
+msgid "HT — Haiti"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1124
+msgid "HU — Hungary"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1125
+msgid "ID — Indonesia"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1126
+msgid "IE — Ireland"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1127
+msgid "IL — Israel"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1128
+msgid "IM — Isle of Man"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1129
+msgid "IN — India"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1130
+msgid "IO — British Indian Ocean Territory"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1131
+msgid "IQ — Iraq"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1132
+msgid "IR — Iran"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1133
+msgid "IS — Iceland"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1134
+msgid "IT — Italy"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1135
+msgid "JE — Jersey"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1136
+msgid "JM — Jamaica"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1137
+msgid "JO — Jordan"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1138
+msgid "JP — Japan"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1139
+msgid "KE — Kenya"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1140
+msgid "KG — Kyrgyzstan"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1141
+msgid "KH — Cambodia"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1142
+msgid "KI — Kiribati"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1143
+msgid "KM — Comoros"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1144
+msgid "KN — Saint Kitts and Nevis"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1145
+msgid "KP — North Korea"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1146
+msgid "KR — South Korea"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1147
+msgid "KW — Kuwait"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1148
+msgid "KY — Cayman Islands"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1149
+msgid "KZ — Kazakhstan"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1150
+msgid "LA — Laos"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1151
+msgid "LB — Lebanon"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1152
+msgid "LC — Saint Lucia"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1153
+msgid "LI — Liechtenstein"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1154
+msgid "LK — Sri Lanka"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1155
+msgid "LR — Liberia"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1156
+msgid "LS — Lesotho"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1157
+msgid "LT — Lithuania"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1158
+msgid "LU — Luxembourg"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1159
+msgid "LV — Latvia"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1160
+msgid "LY — Libya"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1161
+msgid "MA — Morocco"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1162
+msgid "MC — Monaco"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1163
+msgid "MD — Moldova"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1164
+msgid "ME — Montenegro"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1165
+msgid "MF — Saint Martin"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1166
+msgid "MG — Madagascar"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1167
+msgid "MH — Marshall Islands"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1168
+msgid "MK — North Macedonia"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1169
+msgid "ML — Mali"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1170
+msgid "MM — Myanmar"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1171
+msgid "MN — Mongolia"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1172
+msgid "MO — Macao"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1173
+msgid "MP — Northern Mariana Islands"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1174
+msgid "MQ — Martinique"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1175
+msgid "MR — Mauritania"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1176
+msgid "MS — Montserrat"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1177
+msgid "MT — Malta"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1178
+msgid "MU — Mauritius"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1179
+msgid "MV — Maldives"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1180
+msgid "MW — Malawi"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1181
+msgid "MX — Mexico"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1182
+msgid "MY — Malaysia"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1183
+msgid "MZ — Mozambique"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1184
+msgid "NA — Namibia"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1185
+msgid "NC — New Caledonia"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1186
+msgid "NE — Niger"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1187
+msgid "NF — Norfolk Island"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1188
+msgid "NG — Nigeria"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1189
+msgid "NI — Nicaragua"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1190
+msgid "NL — Netherlands"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1191
+msgid "NO — Norway"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1192
+msgid "NP — Nepal"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1193
+msgid "NR — Nauru"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1194
+msgid "NU — Niue"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1195
+msgid "NZ — New Zealand"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1196
+msgid "OM — Oman"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1197
+msgid "PA — Panama"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1198
+msgid "PE — Peru"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1199
+msgid "PF — French Polynesia"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1200
+msgid "PG — Papua New Guinea"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1201
+msgid "PH — Philippines"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1202
+msgid "PK — Pakistan"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1203
+msgid "PL — Poland"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1204
+msgid "PM — Saint Pierre and Miquelon"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1205
+msgid "PN — Pitcairn"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1206
+msgid "PR — Puerto Rico"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1207
+msgid "PS — Palestine"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1208
+msgid "PT — Portugal"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1209
+msgid "PW — Palau"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1210
+msgid "PY — Paraguay"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1211
+msgid "QA — Qatar"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1212
+msgid "RE — Réunion"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1213
+msgid "RO — Romania"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1214
+msgid "RS — Serbia"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1215
+msgid "RU — Russia"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1216
+msgid "RW — Rwanda"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1217
+msgid "SA — Saudi Arabia"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1218
+msgid "SB — Solomon Islands"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1219
+msgid "SC — Seychelles"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1220
+msgid "SD — Sudan"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1221
+msgid "SE — Sweden"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1222
+msgid "SG — Singapore"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1223
+msgid "SH — Saint Helena"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1224
+msgid "SI — Slovenia"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1225
+msgid "SJ — Svalbard and Jan Mayen"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1226
+msgid "SK — Slovakia"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1227
+msgid "SL — Sierra Leone"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1228
+msgid "SM — San Marino"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1229
+msgid "SN — Senegal"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1230
+msgid "SO — Somalia"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1231
+msgid "SR — Suriname"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1232
+msgid "SS — South Sudan"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1233
+msgid "ST — São Tomé and Príncipe"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1234
+msgid "SV — El Salvador"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1235
+msgid "SX — Sint Maarten"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1236
+msgid "SY — Syria"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1237
+msgid "SZ — Eswatini"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1238
+msgid "TC — Turks and Caicos Islands"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1239
+msgid "TD — Chad"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1240
+msgid "TF — French Southern Territories"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1241
+msgid "TG — Togo"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1242
+msgid "TH — Thailand"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1243
+msgid "TJ — Tajikistan"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1244
+msgid "TK — Tokelau"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1245
+msgid "TL — Timor-Leste"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1246
+msgid "TM — Turkmenistan"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1247
+msgid "TN — Tunisia"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1248
+msgid "TO — Tonga"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1249
+msgid "TR — Türkiye"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1250
+msgid "TT — Trinidad and Tobago"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1251
+msgid "TV — Tuvalu"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1252
+msgid "TW — Taiwan"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1253
+msgid "TZ — Tanzania"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1254
+msgid "UA — Ukraine"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1255
+msgid "UG — Uganda"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1256
+msgid "UM — U.S. Minor Outlying Islands"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1257
+msgid "US — United States"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1258
+msgid "UY — Uruguay"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1259
+msgid "UZ — Uzbekistan"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1260
+msgid "VA — Holy See"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1261
+msgid "VC — Saint Vincent and the Grenadines"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1262
+msgid "VE — Venezuela"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1263
+msgid "VG — British Virgin Islands"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1264
+msgid "VI — U.S. Virgin Islands"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1265
+msgid "VN — Viet Nam"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1266
+msgid "VU — Vanuatu"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1267
+msgid "WF — Wallis and Futuna"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1268
+msgid "WS — Samoa"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1269
+msgid "YE — Yemen"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1270
+msgid "YT — Mayotte"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1271
+msgid "ZA — South Africa"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1272
+msgid "ZM — Zambia"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1273
+msgid "ZW — Zimbabwe"
+msgstr ""
+
+#: includes/class-obbp-admin.php:1308
 msgid "Yes"
 msgstr ""
 
-#: includes/class-obbp-admin.php:1002
+#: includes/class-obbp-admin.php:1326
 msgid "You are not allowed to view this page."
 msgstr ""
 
-#: includes/class-obbp-admin.php:1008
-#: includes/class-obbp-portal.php:519
+#: includes/class-obbp-admin.php:1332
+#: includes/class-obbp-portal.php:520
 msgid "Record not found."
 msgstr ""
 
 #: includes/class-obbp-catalog.php:19
-#: includes/class-obbp-portal.php:335
+#: includes/class-obbp-portal.php:336
 msgid "Products & Services"
 msgstr ""
 
@@ -989,15 +2032,7 @@ msgid "No catalog items found."
 msgstr ""
 
 #: includes/class-obbp-catalog.php:42
-msgid "Product Categories"
-msgstr ""
-
-#: includes/class-obbp-catalog.php:42
 msgid "Product Category"
-msgstr ""
-
-#: includes/class-obbp-catalog.php:56
-msgid "Product Tags"
 msgstr ""
 
 #: includes/class-obbp-catalog.php:56
@@ -1060,137 +2095,137 @@ msgstr ""
 msgid "One attribute per line in Label: Value format."
 msgstr ""
 
-#: includes/class-obbp-catalog.php:216
+#: includes/class-obbp-catalog.php:213
 msgid "In stock"
 msgstr ""
 
-#: includes/class-obbp-catalog.php:217
+#: includes/class-obbp-catalog.php:214
 msgid "Out of stock"
 msgstr ""
 
-#: includes/class-obbp-catalog.php:218
+#: includes/class-obbp-catalog.php:215
 msgid "Backorder"
 msgstr ""
 
-#: includes/class-obbp-catalog.php:219
+#: includes/class-obbp-catalog.php:216
 msgid "Made to order"
 msgstr ""
 
-#: includes/class-obbp-catalog.php:220
+#: includes/class-obbp-catalog.php:217
 msgid "Discontinued"
 msgstr ""
 
-#: includes/class-obbp-csv.php:17
+#: includes/class-obbp-csv.php:22
 msgid "CSV Import and Export"
 msgstr ""
 
-#: includes/class-obbp-csv.php:17
+#: includes/class-obbp-csv.php:22
 msgid "Import"
 msgstr ""
 
-#: includes/class-obbp-csv.php:17
+#: includes/class-obbp-csv.php:22
 msgid "Data type"
 msgstr ""
 
-#: includes/class-obbp-csv.php:17
+#: includes/class-obbp-csv.php:22
 msgid "Price list items"
 msgstr ""
 
-#: includes/class-obbp-csv.php:17
+#: includes/class-obbp-csv.php:22
 msgid "Price lists"
 msgstr ""
 
-#: includes/class-obbp-csv.php:17
+#: includes/class-obbp-csv.php:22
 msgid "Price list ID"
 msgstr ""
 
-#: includes/class-obbp-csv.php:17
+#: includes/class-obbp-csv.php:22
 msgid "CSV file"
 msgstr ""
 
-#: includes/class-obbp-csv.php:17
+#: includes/class-obbp-csv.php:22
 msgid "Apply company status from the CSV. This runs each change through the approval workflow, so it can grant portal access to linked users and send status emails."
 msgstr ""
 
-#: includes/class-obbp-csv.php:17
+#: includes/class-obbp-csv.php:22
 msgid "Import CSV"
 msgstr ""
 
-#: includes/class-obbp-csv.php:17
+#: includes/class-obbp-csv.php:22
 msgid "Company headers: name,email,phone,website,tax_id,address_line1,address_line2,city,state,postcode,country,currency,payment_terms,price_list_id,status,status_note. Catalog headers: title,sku,description,unit,price,currency,availability,min_qty,qty_step,lead_time_days,tax_rate,is_service,portal_visible,post_status. Price-list headers: name,slug,description,currency,is_default,is_active,valid_from,valid_to. Price-item headers: sku,unit_price,min_qty,qty_step,lead_time_days,is_active,note."
 msgstr ""
 
-#: includes/class-obbp-csv.php:17
+#: includes/class-obbp-csv.php:22
 msgid "Export"
 msgstr ""
 
-#: includes/class-obbp-csv.php:17
+#: includes/class-obbp-csv.php:22
 msgid "Quote items"
 msgstr ""
 
-#: includes/class-obbp-csv.php:17
+#: includes/class-obbp-csv.php:22
 msgid "Purchase order items"
 msgstr ""
 
-#: includes/class-obbp-csv.php:17
+#: includes/class-obbp-csv.php:22
 msgid "Activity log"
 msgstr ""
 
-#: includes/class-obbp-csv.php:17
-#: includes/class-obbp-portal.php:396
+#: includes/class-obbp-csv.php:22
+#: includes/class-obbp-portal.php:397
 msgid "Download CSV"
 msgstr ""
 
-#: includes/class-obbp-csv.php:42
-#: includes/class-obbp-csv.php:142
-#: includes/class-obbp-portal.php:115
-#: includes/class-obbp-portal.php:257
+#: includes/class-obbp-csv.php:47
+#: includes/class-obbp-csv.php:147
+#: includes/class-obbp-portal.php:120
+#: includes/class-obbp-portal.php:262
 msgid "Access denied."
 msgstr ""
 
-#: includes/class-obbp-csv.php:51
+#: includes/class-obbp-csv.php:56
 msgid "Choose a CSV file."
 msgstr ""
 
-#: includes/class-obbp-csv.php:54
+#: includes/class-obbp-csv.php:59
 msgid "The CSV file is too large."
 msgstr ""
 
-#: includes/class-obbp-csv.php:61
+#: includes/class-obbp-csv.php:66
 msgid "Invalid import type."
 msgstr ""
 
-#: includes/class-obbp-csv.php:65
+#: includes/class-obbp-csv.php:70
 msgid "The CSV could not be read."
 msgstr ""
 
-#: includes/class-obbp-csv.php:70
+#: includes/class-obbp-csv.php:75
 msgid "The CSV is empty."
 msgstr ""
 
-#: includes/class-obbp-csv.php:78
+#: includes/class-obbp-csv.php:83
 msgid "The CSV header is invalid."
 msgstr ""
 
-#: includes/class-obbp-csv.php:89
+#: includes/class-obbp-csv.php:94
 msgid "The CSV is missing required columns."
 msgstr ""
 
 #. translators: %d: line number in the imported CSV file.
-#: includes/class-obbp-csv.php:105
+#: includes/class-obbp-csv.php:110
 #, php-format
 msgid "Line %d has an invalid column count."
 msgstr ""
 
 #. translators: 1: line number in the imported CSV file, 2: the message recorded for that line.
-#: includes/class-obbp-csv.php:117
-#: includes/class-obbp-csv.php:315
+#: includes/class-obbp-csv.php:122
+#: includes/class-obbp-csv.php:321
 #, php-format
 msgid "Line %1$d: %2$s"
 msgstr ""
 
 #. translators: %d: number of rows imported.
-#: includes/class-obbp-csv.php:126
+#: includes/class-obbp-csv.php:131
 #, php-format
 msgid "%d row imported successfully."
 msgid_plural "%d rows imported successfully."
@@ -1198,7 +2233,7 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. translators: %d: number of rows that imported but need review.
-#: includes/class-obbp-csv.php:129
+#: includes/class-obbp-csv.php:134
 #, php-format
 msgid "%d row needs follow-up."
 msgid_plural "%d rows need follow-up."
@@ -1206,632 +2241,648 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. translators: %d: number of rows that were rejected.
-#: includes/class-obbp-csv.php:133
+#: includes/class-obbp-csv.php:138
 #, php-format
 msgid "%d row skipped."
 msgid_plural "%d rows skipped."
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/class-obbp-csv.php:161
+#: includes/class-obbp-csv.php:166
 msgid "Invalid export type."
 msgstr ""
 
-#: includes/class-obbp-csv.php:214
+#: includes/class-obbp-csv.php:219
 msgid "Company name and valid email are required."
 msgstr ""
 
-#: includes/class-obbp-csv.php:231
+#: includes/class-obbp-csv.php:236
 msgid "The company currency is invalid."
 msgstr ""
 
-#: includes/class-obbp-csv.php:238
+#: includes/class-obbp-csv.php:243
 msgid "The company country code is invalid."
 msgstr ""
 
-#: includes/class-obbp-csv.php:266
+#: includes/class-obbp-csv.php:271
 msgid "Company row could not be updated."
 msgstr ""
 
-#: includes/class-obbp-csv.php:274
+#: includes/class-obbp-csv.php:280
 msgid "Company row could not be inserted."
 msgstr ""
 
-#: includes/class-obbp-csv.php:278
+#: includes/class-obbp-csv.php:284
 msgid "New companies are created as pending; approve them from the company screen."
 msgstr ""
 
 #. translators: %s: the company status found in the CSV file.
-#: includes/class-obbp-csv.php:294
+#: includes/class-obbp-csv.php:300
 #, php-format
 msgid "Status \"%s\" was ignored; tick \"Apply company status\" to import status changes."
 msgstr ""
 
-#: includes/class-obbp-csv.php:302
+#: includes/class-obbp-csv.php:308
 msgid "Applied by CSV import."
 msgstr ""
 
 #. translators: 1: the company status from the CSV file, 2: why the status change was refused.
-#: includes/class-obbp-csv.php:307
+#: includes/class-obbp-csv.php:313
 #, php-format
 msgid "Status \"%1$s\" was not applied: %2$s"
 msgstr ""
 
-#: includes/class-obbp-csv.php:323
+#: includes/class-obbp-csv.php:329
 msgid "Catalog title and SKU are required."
 msgstr ""
 
-#: includes/class-obbp-csv.php:338
+#: includes/class-obbp-csv.php:344
 msgid "Catalog row could not be saved."
 msgstr ""
 
-#: includes/class-obbp-csv.php:348
+#: includes/class-obbp-csv.php:354
 msgid "Catalog numeric values are invalid."
 msgstr ""
 
-#: includes/class-obbp-csv.php:380
+#: includes/class-obbp-csv.php:387
 msgid "A valid price list name and currency are required."
 msgstr ""
 
-#: includes/class-obbp-csv.php:387
+#: includes/class-obbp-csv.php:394
 msgid "The price list slug is invalid."
 msgstr ""
 
 #. translators: %s: name of the date field, such as valid_from.
-#: includes/class-obbp-csv.php:403
+#: includes/class-obbp-csv.php:410
 #, php-format
 msgid "The %s date is invalid."
 msgstr ""
 
-#: includes/class-obbp-csv.php:408
+#: includes/class-obbp-csv.php:415
 msgid "The price list end date must not precede its start date."
 msgstr ""
 
-#: includes/class-obbp-csv.php:438
+#: includes/class-obbp-csv.php:445
 msgid "Price list row could not be updated."
 msgstr ""
 
-#: includes/class-obbp-csv.php:444
+#: includes/class-obbp-csv.php:451
 msgid "Price list row could not be inserted."
 msgstr ""
 
-#: includes/class-obbp-csv.php:459
+#: includes/class-obbp-csv.php:467
 msgid "A valid price list ID and SKU are required."
 msgstr ""
 
 #. translators: %s: the product SKU that could not be matched.
-#: includes/class-obbp-csv.php:464
+#: includes/class-obbp-csv.php:472
 #, php-format
 msgid "No catalog product uses SKU %s."
 msgstr ""
 
-#: includes/class-obbp-csv.php:470
+#: includes/class-obbp-csv.php:478
 msgid "Price list numeric values are invalid."
 msgstr ""
 
-#: includes/class-obbp-csv.php:490
-#: includes/class-obbp-csv.php:496
+#: includes/class-obbp-csv.php:498
+#: includes/class-obbp-csv.php:504
 msgid "Price list row could not be saved."
 msgstr ""
 
-#: includes/class-obbp-mailer.php:15
+#: includes/class-obbp-mailer.php:20
 msgid "Your B2B account has been approved"
 msgstr ""
 
-#: includes/class-obbp-mailer.php:16
+#: includes/class-obbp-mailer.php:21
 msgid "Update to your B2B account"
 msgstr ""
 
-#: includes/class-obbp-mailer.php:19
+#: includes/class-obbp-mailer.php:24
 msgid "Your company account is approved. You can now sign in and submit RFQs."
 msgstr ""
 
 #. translators: 1: company account status, 2: note explaining the status change.
-#: includes/class-obbp-mailer.php:21
+#: includes/class-obbp-mailer.php:26
 #, php-format
 msgid "Your company account status is %1$s. %2$s"
 msgstr ""
 
 #. translators: 1: company name, 2: RFQ reference number, 3: number of line items.
-#: includes/class-obbp-mailer.php:34
+#: includes/class-obbp-mailer.php:39
 #, php-format
 msgid "%1$s submitted RFQ %2$s with %3$d items."
 msgstr ""
 
 #. translators: %s: RFQ reference number.
-#: includes/class-obbp-mailer.php:40
+#: includes/class-obbp-mailer.php:45
 #, php-format
 msgid "New RFQ: %s"
 msgstr ""
 
 #. translators: 1: quotation reference number, 2: last date the quotation is valid.
-#: includes/class-obbp-mailer.php:54
+#: includes/class-obbp-mailer.php:59
 #, php-format
 msgid "Quote %1$s is available in your B2B portal. Valid until %2$s."
 msgstr ""
 
 #. translators: %s: quotation reference number.
-#: includes/class-obbp-mailer.php:56
+#: includes/class-obbp-mailer.php:61
 #, php-format
 msgid "New quote: %s"
 msgstr ""
 
 #. translators: %s: quotation reference number.
-#: includes/class-obbp-mailer.php:69
+#: includes/class-obbp-mailer.php:74
 #, php-format
 msgid "Quote %s was accepted. A draft purchase order has been created."
 msgstr ""
 
 #. translators: 1: quotation reference number, 2: reason given by the customer.
-#: includes/class-obbp-mailer.php:71
+#: includes/class-obbp-mailer.php:76
 #, php-format
 msgid "Quote %1$s was rejected. Reason: %2$s"
 msgstr ""
 
 #. translators: 1: quotation reference number, 2: the customer's decision, either accepted or rejected.
-#: includes/class-obbp-mailer.php:77
+#: includes/class-obbp-mailer.php:82
 #, php-format
 msgid "Quote %1$s: %2$s"
 msgstr ""
 
 #. translators: 1: purchase order reference number, 2: order grand total, 3: currency code.
-#: includes/class-obbp-mailer.php:90
+#: includes/class-obbp-mailer.php:95
 #, php-format
 msgid "Purchase order %1$s has been issued. Total: %2$s %3$s."
 msgstr ""
 
 #. translators: %s: purchase order reference number.
-#: includes/class-obbp-mailer.php:94
+#: includes/class-obbp-mailer.php:99
 #, php-format
 msgid "Purchase order: %s"
 msgstr ""
 
-#: includes/class-obbp-portal.php:26
+#: includes/class-obbp-portal.php:31
 msgid "Adding…"
 msgstr ""
 
-#: includes/class-obbp-portal.php:73
+#: includes/class-obbp-portal.php:78
 msgid "Customer workspace"
 msgstr ""
 
-#: includes/class-obbp-portal.php:73
+#: includes/class-obbp-portal.php:78
 msgid "Signed in for"
 msgstr ""
 
-#: includes/class-obbp-portal.php:74
+#: includes/class-obbp-portal.php:79
 msgid "Portal navigation"
 msgstr ""
 
-#: includes/class-obbp-portal.php:75
+#: includes/class-obbp-portal.php:80
 msgid "Overview"
 msgstr ""
 
-#: includes/class-obbp-portal.php:210
+#: includes/class-obbp-portal.php:215
 msgid "Item added to your RFQ."
 msgstr ""
 
-#: includes/class-obbp-portal.php:229
+#: includes/class-obbp-portal.php:234
 msgid "Items copied to a new draft RFQ."
 msgstr ""
 
-#: includes/class-obbp-portal.php:265
+#: includes/class-obbp-portal.php:270
 msgid "Invalid download."
 msgstr ""
 
-#: includes/class-obbp-portal.php:269
+#: includes/class-obbp-portal.php:274
 msgid "Quote not found."
 msgstr ""
 
-#: includes/class-obbp-portal.php:295
+#: includes/class-obbp-portal.php:300
 msgid "Secure customer access"
 msgstr ""
 
-#: includes/class-obbp-portal.php:295
+#: includes/class-obbp-portal.php:300
 msgid "Sign in to your B2B portal"
 msgstr ""
 
-#: includes/class-obbp-portal.php:295
+#: includes/class-obbp-portal.php:300
 msgid "Browse products, request quotations, and track purchase orders."
 msgstr ""
 
-#: includes/class-obbp-portal.php:295
+#: includes/class-obbp-portal.php:300
 msgid "Email or username"
 msgstr ""
 
-#: includes/class-obbp-portal.php:295
+#: includes/class-obbp-portal.php:300
 msgid "Password"
 msgstr ""
 
-#: includes/class-obbp-portal.php:295
+#: includes/class-obbp-portal.php:300
 msgid "Sign In"
 msgstr ""
 
-#: includes/class-obbp-portal.php:295
+#: includes/class-obbp-portal.php:300
 msgid "Forgot password?"
 msgstr ""
 
-#: includes/class-obbp-portal.php:304
+#: includes/class-obbp-portal.php:309
 msgid "Account access"
 msgstr ""
 
-#: includes/class-obbp-portal.php:304
+#: includes/class-obbp-portal.php:309
 msgid "Portal access is not available"
 msgstr ""
 
-#: includes/class-obbp-portal.php:304
+#: includes/class-obbp-portal.php:309
 msgid "Your account must be linked to an approved company. Contact the supplier if you need access."
 msgstr ""
 
-#: includes/class-obbp-portal.php:304
+#: includes/class-obbp-portal.php:309
 msgid "Sign Out"
 msgstr ""
 
-#: includes/class-obbp-portal.php:319
+#: includes/class-obbp-portal.php:320
 msgid "Procurement workspace"
 msgstr ""
 
-#: includes/class-obbp-portal.php:319
+#: includes/class-obbp-portal.php:320
 msgid "Good to see you"
 msgstr ""
 
-#: includes/class-obbp-portal.php:319
+#: includes/class-obbp-portal.php:320
 msgid "Create a request, compare a quote, and follow fulfillment from one place."
 msgstr ""
 
-#: includes/class-obbp-portal.php:319
+#: includes/class-obbp-portal.php:320
 msgid "Start a New RFQ"
 msgstr ""
 
-#: includes/class-obbp-portal.php:320
+#: includes/class-obbp-portal.php:321
 msgid "Total RFQs"
 msgstr ""
 
-#: includes/class-obbp-portal.php:320
+#: includes/class-obbp-portal.php:321
 msgid "Purchase orders"
 msgstr ""
 
-#: includes/class-obbp-portal.php:321
+#: includes/class-obbp-portal.php:322
 msgid "Recent requests"
 msgstr ""
 
-#: includes/class-obbp-portal.php:321
+#: includes/class-obbp-portal.php:322
 msgid "View all"
 msgstr ""
 
-#: includes/class-obbp-portal.php:335
+#: includes/class-obbp-portal.php:336
 msgid "Approved catalog"
 msgstr ""
 
-#: includes/class-obbp-portal.php:335
+#: includes/class-obbp-portal.php:336
 msgid "Add one or many items to a draft RFQ."
 msgstr ""
 
-#: includes/class-obbp-portal.php:335
+#: includes/class-obbp-portal.php:336
 msgid "Search catalog"
 msgstr ""
 
-#: includes/class-obbp-portal.php:336
+#: includes/class-obbp-portal.php:337
 msgid "per"
 msgstr ""
 
-#: includes/class-obbp-portal.php:336
+#: includes/class-obbp-portal.php:337
 msgid "Optional specification"
 msgstr ""
 
-#: includes/class-obbp-portal.php:336
+#: includes/class-obbp-portal.php:337
 msgid "Add to RFQ"
 msgstr ""
 
-#: includes/class-obbp-portal.php:336
+#: includes/class-obbp-portal.php:337
 msgid "No catalog items found"
 msgstr ""
 
-#: includes/class-obbp-portal.php:336
+#: includes/class-obbp-portal.php:337
 msgid "Try a different search or ask the supplier to add a product."
 msgstr ""
 
-#: includes/class-obbp-portal.php:345
+#: includes/class-obbp-portal.php:346
 msgid "Requests"
 msgstr ""
 
-#: includes/class-obbp-portal.php:345
+#: includes/class-obbp-portal.php:346
 msgid "Request for Quotations"
 msgstr ""
 
-#: includes/class-obbp-portal.php:345
+#: includes/class-obbp-portal.php:346
 msgid "Track drafts, submissions, and quote outcomes."
 msgstr ""
 
-#: includes/class-obbp-portal.php:345
+#: includes/class-obbp-portal.php:346
 msgid "New RFQ"
 msgstr ""
 
-#: includes/class-obbp-portal.php:352
+#: includes/class-obbp-portal.php:353
 msgid "Updated"
 msgstr ""
 
-#: includes/class-obbp-portal.php:352
+#: includes/class-obbp-portal.php:353
 msgid "No requests found."
 msgstr ""
 
-#: includes/class-obbp-portal.php:367
+#: includes/class-obbp-portal.php:368
 msgid "Request Details"
 msgstr ""
 
-#: includes/class-obbp-portal.php:368
+#: includes/class-obbp-portal.php:369
 msgid "Request Information"
 msgstr ""
 
-#: includes/class-obbp-portal.php:368
+#: includes/class-obbp-portal.php:369
 msgid "Subject"
 msgstr ""
 
-#: includes/class-obbp-portal.php:368
+#: includes/class-obbp-portal.php:369
 msgid "Requested delivery date"
 msgstr ""
 
-#: includes/class-obbp-portal.php:368
+#: includes/class-obbp-portal.php:369
 msgid "Notes"
 msgstr ""
 
-#: includes/class-obbp-portal.php:368
+#: includes/class-obbp-portal.php:369
 msgid "Save Request"
 msgstr ""
 
-#: includes/class-obbp-portal.php:369
+#: includes/class-obbp-portal.php:370
 msgid "Requested Items"
 msgstr ""
 
-#: includes/class-obbp-portal.php:369
+#: includes/class-obbp-portal.php:370
 msgid "Add more items"
 msgstr ""
 
-#: includes/class-obbp-portal.php:369
+#: includes/class-obbp-portal.php:370
 msgid "No items in this request."
 msgstr ""
 
-#: includes/class-obbp-portal.php:369
+#: includes/class-obbp-portal.php:370
 msgid "Update"
 msgstr ""
 
-#: includes/class-obbp-portal.php:369
+#: includes/class-obbp-portal.php:370
 msgid "Remove this item?"
 msgstr ""
 
-#: includes/class-obbp-portal.php:369
+#: includes/class-obbp-portal.php:370
 msgid "Remove"
 msgstr ""
 
-#: includes/class-obbp-portal.php:370
+#: includes/class-obbp-portal.php:371
 msgid "Ready to request a price?"
 msgstr ""
 
-#: includes/class-obbp-portal.php:370
+#: includes/class-obbp-portal.php:371
 msgid "Submit RFQ"
 msgstr ""
 
-#: includes/class-obbp-portal.php:371
+#: includes/class-obbp-portal.php:372
 msgid "Reorder These Items"
 msgstr ""
 
-#: includes/class-obbp-portal.php:380
+#: includes/class-obbp-portal.php:381
 msgid "Offers"
 msgstr ""
 
-#: includes/class-obbp-portal.php:380
+#: includes/class-obbp-portal.php:381
 msgid "Quotations"
 msgstr ""
 
-#: includes/class-obbp-portal.php:380
+#: includes/class-obbp-portal.php:381
 msgid "Review pricing, print, download, and respond."
 msgstr ""
 
-#: includes/class-obbp-portal.php:380
+#: includes/class-obbp-portal.php:381
 msgid "No quotations found."
 msgstr ""
 
-#: includes/class-obbp-portal.php:396
+#: includes/class-obbp-portal.php:397
 msgid "Quotation"
 msgstr ""
 
-#: includes/class-obbp-portal.php:396
-#: includes/class-obbp-portal.php:438
+#: includes/class-obbp-portal.php:397
+#: includes/class-obbp-portal.php:439
 msgid "Print"
 msgstr ""
 
-#: includes/class-obbp-portal.php:397
+#: includes/class-obbp-portal.php:398
 msgid "Prepared for"
 msgstr ""
 
-#: includes/class-obbp-portal.php:397
+#: includes/class-obbp-portal.php:398
 msgid "Quote total"
 msgstr ""
 
-#: includes/class-obbp-portal.php:397
-#: includes/class-obbp-portal.php:421
+#: includes/class-obbp-portal.php:398
+#: includes/class-obbp-portal.php:422
 msgid "Item"
 msgstr ""
 
-#: includes/class-obbp-portal.php:398
+#: includes/class-obbp-portal.php:399
 msgid "Accept quotation"
 msgstr ""
 
-#: includes/class-obbp-portal.php:398
+#: includes/class-obbp-portal.php:399
 msgid "Confirm the quantities you want to order"
 msgstr ""
 
-#: includes/class-obbp-portal.php:398
+#: includes/class-obbp-portal.php:399
 msgid "Set a quantity to zero to decline that item. Acceptance creates a draft purchase order."
 msgstr ""
 
-#: includes/class-obbp-portal.php:398
+#: includes/class-obbp-portal.php:399
 msgid "Accept & Create Order"
 msgstr ""
 
-#: includes/class-obbp-portal.php:398
+#: includes/class-obbp-portal.php:399
 msgid "Reason for rejection"
 msgstr ""
 
-#: includes/class-obbp-portal.php:398
+#: includes/class-obbp-portal.php:399
 msgid "Reject Quotation"
 msgstr ""
 
-#: includes/class-obbp-portal.php:398
+#: includes/class-obbp-portal.php:399
 msgid "This quotation requires a contact with quote approval permission."
 msgstr ""
 
-#: includes/class-obbp-portal.php:407
+#: includes/class-obbp-portal.php:408
 msgid "Fulfillment"
 msgstr ""
 
-#: includes/class-obbp-portal.php:407
+#: includes/class-obbp-portal.php:408
 msgid "Purchase Order History"
 msgstr ""
 
-#: includes/class-obbp-portal.php:407
+#: includes/class-obbp-portal.php:408
 msgid "Review issued orders and fulfillment status."
 msgstr ""
 
-#: includes/class-obbp-portal.php:407
+#: includes/class-obbp-portal.php:408
 msgid "No purchase orders found."
 msgstr ""
 
-#: includes/class-obbp-portal.php:421
+#: includes/class-obbp-portal.php:422
 msgid "Purchase Order"
 msgstr ""
 
-#: includes/class-obbp-portal.php:421
+#: includes/class-obbp-portal.php:422
 msgid "Ship to"
 msgstr ""
 
-#: includes/class-obbp-portal.php:421
+#: includes/class-obbp-portal.php:422
 msgid "Order total"
 msgstr ""
 
-#: includes/class-obbp-portal.php:421
+#: includes/class-obbp-portal.php:422
 msgid "Please confirm receipt of this purchase order."
 msgstr ""
 
-#: includes/class-obbp-portal.php:421
+#: includes/class-obbp-portal.php:422
 msgid "Acknowledge Order"
 msgstr ""
 
-#: includes/class-obbp-portal.php:438
+#: includes/class-obbp-portal.php:439
 msgid "Thank you for your business."
 msgstr ""
 
-#: includes/class-obbp-portal.php:438
+#: includes/class-obbp-portal.php:439
 msgid "Return to portal"
 msgstr ""
 
-#: includes/class-obbp-portal.php:495
+#: includes/class-obbp-portal.php:496
 msgid "Previous"
 msgstr ""
 
-#: includes/class-obbp-portal.php:495
+#: includes/class-obbp-portal.php:496
 msgid "Next"
 msgstr ""
 
-#: includes/class-obbp-portal.php:519
+#: includes/class-obbp-portal.php:520
 msgid "Return to overview"
 msgstr ""
 
-#: includes/class-obbp-repository.php:624
+#: includes/class-obbp-repository.php:749
+msgid "Pending companies"
+msgstr ""
+
+#: includes/class-obbp-repository.php:750
+msgid "RFQs awaiting quote"
+msgstr ""
+
+#: includes/class-obbp-repository.php:751
+msgid "Quotes awaiting response"
+msgstr ""
+
+#: includes/class-obbp-repository.php:752
+msgid "Open purchase orders"
+msgstr ""
+
+#: includes/class-obbp-repository.php:825
 msgid "Pending"
 msgstr ""
 
-#: includes/class-obbp-repository.php:624
+#: includes/class-obbp-repository.php:825
 msgid "Approved"
 msgstr ""
 
-#: includes/class-obbp-repository.php:624
-#: includes/class-obbp-repository.php:625
-#: includes/class-obbp-repository.php:626
+#: includes/class-obbp-repository.php:825
+#: includes/class-obbp-repository.php:826
+#: includes/class-obbp-repository.php:827
 msgid "Rejected"
 msgstr ""
 
-#: includes/class-obbp-repository.php:624
+#: includes/class-obbp-repository.php:825
 msgid "Suspended"
 msgstr ""
 
-#: includes/class-obbp-repository.php:625
-#: includes/class-obbp-repository.php:626
-#: includes/class-obbp-repository.php:627
+#: includes/class-obbp-repository.php:826
+#: includes/class-obbp-repository.php:827
+#: includes/class-obbp-repository.php:828
 msgid "Draft"
 msgstr ""
 
-#: includes/class-obbp-repository.php:625
+#: includes/class-obbp-repository.php:826
 msgid "Under review"
 msgstr ""
 
-#: includes/class-obbp-repository.php:625
+#: includes/class-obbp-repository.php:826
 msgid "Quoted"
 msgstr ""
 
-#: includes/class-obbp-repository.php:625
+#: includes/class-obbp-repository.php:826
 msgid "Ordered"
 msgstr ""
 
-#: includes/class-obbp-repository.php:625
-#: includes/class-obbp-repository.php:627
+#: includes/class-obbp-repository.php:826
+#: includes/class-obbp-repository.php:828
 msgid "Closed"
 msgstr ""
 
-#: includes/class-obbp-repository.php:625
-#: includes/class-obbp-repository.php:626
-#: includes/class-obbp-repository.php:627
+#: includes/class-obbp-repository.php:826
+#: includes/class-obbp-repository.php:827
+#: includes/class-obbp-repository.php:828
 msgid "Cancelled"
 msgstr ""
 
-#: includes/class-obbp-repository.php:626
+#: includes/class-obbp-repository.php:827
 msgid "Sent"
 msgstr ""
 
-#: includes/class-obbp-repository.php:626
+#: includes/class-obbp-repository.php:827
 msgid "Viewed"
 msgstr ""
 
-#: includes/class-obbp-repository.php:626
+#: includes/class-obbp-repository.php:827
 msgid "Accepted"
 msgstr ""
 
-#: includes/class-obbp-repository.php:626
+#: includes/class-obbp-repository.php:827
 msgid "Partially accepted"
 msgstr ""
 
-#: includes/class-obbp-repository.php:626
+#: includes/class-obbp-repository.php:827
 msgid "Expired"
 msgstr ""
 
-#: includes/class-obbp-repository.php:626
+#: includes/class-obbp-repository.php:827
 msgid "Superseded"
 msgstr ""
 
-#: includes/class-obbp-repository.php:627
+#: includes/class-obbp-repository.php:828
 msgid "Issued"
 msgstr ""
 
-#: includes/class-obbp-repository.php:627
+#: includes/class-obbp-repository.php:828
 msgid "Confirmed"
 msgstr ""
 
-#: includes/class-obbp-repository.php:627
+#: includes/class-obbp-repository.php:828
 msgid "Acknowledged"
 msgstr ""
 
-#: includes/class-obbp-repository.php:627
+#: includes/class-obbp-repository.php:828
 msgid "In production"
 msgstr ""
 
-#: includes/class-obbp-repository.php:627
+#: includes/class-obbp-repository.php:828
 msgid "Dispatched"
 msgstr ""
 
-#: includes/class-obbp-repository.php:627
+#: includes/class-obbp-repository.php:828
 msgid "Delivered"
 msgstr ""
 
-#: includes/class-obbp-repository.php:627
+#: includes/class-obbp-repository.php:828
 msgid "Completed"
 msgstr ""
 
@@ -1847,366 +2898,366 @@ msgstr ""
 msgid "B2B Customer"
 msgstr ""
 
-#: includes/class-obbp-workflow.php:22
+#: includes/class-obbp-workflow.php:27
 msgid "That company status transition is not allowed."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:25
-#: includes/class-obbp-workflow.php:1007
+#: includes/class-obbp-workflow.php:30
+#: includes/class-obbp-workflow.php:1013
 msgid "Please provide a reason."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:31
+#: includes/class-obbp-workflow.php:36
 msgid "That company status transition is no longer allowed."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:39
+#: includes/class-obbp-workflow.php:44
 msgid "An active primary contact is required before approval."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:69
+#: includes/class-obbp-workflow.php:74
 msgid "The company status could not be committed."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:83
+#: includes/class-obbp-workflow.php:89
 msgid "Your company is not approved for portal access."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:86
+#: includes/class-obbp-workflow.php:92
 msgid "You are not linked to this company."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:102
+#: includes/class-obbp-workflow.php:108
 msgid "The RFQ could not be created."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:106
+#: includes/class-obbp-workflow.php:112
 msgid "The RFQ reference could not be created."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:117
+#: includes/class-obbp-workflow.php:123
 msgid "Company access is required."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:121
+#: includes/class-obbp-workflow.php:127
 msgid "This product is not available."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:125
-#: includes/class-obbp-workflow.php:259
+#: includes/class-obbp-workflow.php:131
+#: includes/class-obbp-workflow.php:265
 msgid "This product is not priced in your company currency."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:154
-#: includes/class-obbp-workflow.php:275
+#: includes/class-obbp-workflow.php:160
+#: includes/class-obbp-workflow.php:281
 msgid "The RFQ item could not be updated."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:170
+#: includes/class-obbp-workflow.php:176
 msgid "The RFQ item could not be added."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:184
-#: includes/class-obbp-workflow.php:200
+#: includes/class-obbp-workflow.php:190
+#: includes/class-obbp-workflow.php:206
 msgid "This RFQ can no longer be edited."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:188
+#: includes/class-obbp-workflow.php:194
 msgid "Enter a valid delivery date."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:205
-#: includes/class-obbp-workflow.php:573
-#: includes/class-obbp-workflow.php:714
+#: includes/class-obbp-workflow.php:211
+#: includes/class-obbp-workflow.php:579
+#: includes/class-obbp-workflow.php:720
 msgid "The RFQ could not be updated."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:217
+#: includes/class-obbp-workflow.php:223
 msgid "Only a draft RFQ can be submitted."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:223
+#: includes/class-obbp-workflow.php:229
 msgid "This RFQ has already been submitted."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:228
+#: includes/class-obbp-workflow.php:234
 msgid "Add at least one item before submitting."
 msgstr ""
 
 #. translators: %s: product name from the RFQ line.
-#: includes/class-obbp-workflow.php:236
+#: includes/class-obbp-workflow.php:242
 #, php-format
 msgid "%s no longer meets the current order quantity rules. Please review the quantity and try again."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:242
+#: includes/class-obbp-workflow.php:248
 msgid "The RFQ could not be submitted."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:255
-#: includes/class-obbp-workflow.php:270
+#: includes/class-obbp-workflow.php:261
+#: includes/class-obbp-workflow.php:276
 msgid "The RFQ item cannot be edited."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:287
-#: includes/class-obbp-workflow.php:294
+#: includes/class-obbp-workflow.php:293
+#: includes/class-obbp-workflow.php:300
 msgid "The RFQ item cannot be removed."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:299
+#: includes/class-obbp-workflow.php:305
 msgid "The RFQ item could not be removed."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:311
-#: includes/class-obbp-workflow.php:952
+#: includes/class-obbp-workflow.php:317
+#: includes/class-obbp-workflow.php:958
 msgid "RFQ not found."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:314
 #: includes/class-obbp-workflow.php:320
+#: includes/class-obbp-workflow.php:326
 msgid "This RFQ cannot be quoted in its current state."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:328
+#: includes/class-obbp-workflow.php:334
 msgid "This RFQ already has an active quote."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:349
+#: includes/class-obbp-workflow.php:355
 msgid "The quote could not be created."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:353
+#: includes/class-obbp-workflow.php:359
 msgid "The quote reference could not be created."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:365
+#: includes/class-obbp-workflow.php:371
 msgid "A product is not priced in the company currency."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:386
+#: includes/class-obbp-workflow.php:392
 msgid "A quote item could not be created."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:392
+#: includes/class-obbp-workflow.php:398
 msgid "The RFQ has no valid quote items."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:404
-#: includes/class-obbp-workflow.php:458
+#: includes/class-obbp-workflow.php:410
+#: includes/class-obbp-workflow.php:464
 msgid "Only draft quotes can be changed."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:412
+#: includes/class-obbp-workflow.php:418
 msgid "Enter a valid quote expiry date."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:452
+#: includes/class-obbp-workflow.php:458
 msgid "Add at least one valid quote item."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:475
+#: includes/class-obbp-workflow.php:481
 msgid "The quote could not be updated."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:480
+#: includes/class-obbp-workflow.php:486
 msgid "A quote item could not be saved."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:485
+#: includes/class-obbp-workflow.php:491
 msgid "The quote totals could not be calculated."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:535
+#: includes/class-obbp-workflow.php:541
 msgid "Only draft quotes can be sent."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:538
-#: includes/class-obbp-workflow.php:557
+#: includes/class-obbp-workflow.php:544
+#: includes/class-obbp-workflow.php:563
 msgid "An expired quote cannot be sent."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:547
+#: includes/class-obbp-workflow.php:553
 msgid "The RFQ cannot be quoted in its current state."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:553
+#: includes/class-obbp-workflow.php:559
 msgid "This quote has already been sent."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:562
+#: includes/class-obbp-workflow.php:568
 msgid "Add at least one quote item."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:567
+#: includes/class-obbp-workflow.php:573
 msgid "The quote could not be sent."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:619
-#: includes/class-obbp-workflow.php:623
+#: includes/class-obbp-workflow.php:625
+#: includes/class-obbp-workflow.php:629
 msgid "You are not allowed to accept this quote."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:632
-#: includes/class-obbp-workflow.php:646
+#: includes/class-obbp-workflow.php:638
+#: includes/class-obbp-workflow.php:652
 msgid "This RFQ is no longer open for quote acceptance."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:638
+#: includes/class-obbp-workflow.php:644
 msgid "This quote is not open for acceptance."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:642
-#: includes/class-obbp-workflow.php:743
+#: includes/class-obbp-workflow.php:648
+#: includes/class-obbp-workflow.php:749
 msgid "This quote has expired."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:651
+#: includes/class-obbp-workflow.php:657
 msgid "Another purchase order already exists for this RFQ."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:662
+#: includes/class-obbp-workflow.php:668
 msgid "Enter a quantity for every quote item."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:667
-#: includes/class-obbp-workflow.php:672
+#: includes/class-obbp-workflow.php:673
+#: includes/class-obbp-workflow.php:678
 msgid "Enter valid accepted quantities for every item."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:684
+#: includes/class-obbp-workflow.php:690
 msgid "Accept at least one item."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:689
+#: includes/class-obbp-workflow.php:695
 msgid "Accepted quantities could not be saved."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:703
-#: includes/class-obbp-workflow.php:748
+#: includes/class-obbp-workflow.php:709
+#: includes/class-obbp-workflow.php:754
 msgid "The quote response could not be saved."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:729
+#: includes/class-obbp-workflow.php:735
 msgid "You are not allowed to reject this quote."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:733
+#: includes/class-obbp-workflow.php:739
 msgid "Please provide a rejection reason."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:739
+#: includes/class-obbp-workflow.php:745
 msgid "This quote is not open for a response."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:774
+#: includes/class-obbp-workflow.php:780
 msgid "The quote is not accepted."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:778
+#: includes/class-obbp-workflow.php:784
 msgid "A purchase order already exists for this quote."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:797
+#: includes/class-obbp-workflow.php:803
 msgid "The purchase order could not be created."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:801
+#: includes/class-obbp-workflow.php:807
 msgid "The purchase order reference could not be created."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:839
+#: includes/class-obbp-workflow.php:845
 msgid "A purchase order item could not be saved."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:844
+#: includes/class-obbp-workflow.php:850
 msgid "The accepted quote has no purchasable items."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:851
+#: includes/class-obbp-workflow.php:857
 msgid "The purchase order total could not be saved."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:862
+#: includes/class-obbp-workflow.php:868
 msgid "Only draft purchase orders can be issued."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:868
+#: includes/class-obbp-workflow.php:874
 msgid "This purchase order has already been issued."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:873
+#: includes/class-obbp-workflow.php:879
 msgid "The purchase order could not be issued."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:887
 #: includes/class-obbp-workflow.php:893
+#: includes/class-obbp-workflow.php:899
 msgid "This purchase order cannot be acknowledged."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:898
+#: includes/class-obbp-workflow.php:904
 msgid "The purchase order could not be acknowledged."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:920
+#: includes/class-obbp-workflow.php:926
 msgid "That purchase order transition is not allowed."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:926
+#: includes/class-obbp-workflow.php:932
 msgid "That purchase order transition is no longer allowed."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:940
+#: includes/class-obbp-workflow.php:946
 msgid "The purchase order status could not be saved."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:960
+#: includes/class-obbp-workflow.php:966
 msgid "None of the previous items are currently available."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:983
+#: includes/class-obbp-workflow.php:989
 msgid "A reordered item could not be added."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:1003
+#: includes/class-obbp-workflow.php:1009
 msgid "That RFQ transition is not allowed."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:1013
+#: includes/class-obbp-workflow.php:1019
 msgid "That RFQ transition is no longer allowed."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:1026
+#: includes/class-obbp-workflow.php:1032
 msgid "The RFQ status could not be saved."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:1033
+#: includes/class-obbp-workflow.php:1039
 msgid "Open quotes could not be cancelled."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:1097
+#: includes/class-obbp-workflow.php:1103
 msgid "Link this contact to an existing WordPress user before approving the company."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:1102
+#: includes/class-obbp-workflow.php:1108
 msgid "This contact is already linked to another company."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:1106
+#: includes/class-obbp-workflow.php:1112
 msgid "The company contact could not be linked to its portal account."
 msgstr ""
 
-#: includes/class-obbp-workflow.php:1163
+#: includes/class-obbp-workflow.php:1169
 msgid "Enter a valid quantity."
 msgstr ""
 
 #. translators: %s: the minimum order quantity for this product.
-#: includes/class-obbp-workflow.php:1170
+#: includes/class-obbp-workflow.php:1176
 #, php-format
 msgid "The minimum quantity is %s."
 msgstr ""
 
 #. translators: %s: the quantity increment this product must be ordered in.
-#: includes/class-obbp-workflow.php:1176
+#: includes/class-obbp-workflow.php:1182
 #, php-format
 msgid "Use increments of %s."
 msgstr ""

@@ -314,9 +314,9 @@ final class OBBP_Admin
             <?php $this->text_field('city', __('City', 'obydullah-b2b-portal'), $company['city'] ?? ''); ?>
             <?php $this->text_field('state', __('State', 'obydullah-b2b-portal'), $company['state'] ?? ''); ?>
             <?php $this->text_field('postcode', __('Postcode', 'obydullah-b2b-portal'), $company['postcode'] ?? ''); ?>
-            <tr><th><label for="obbp_country"><?php esc_html_e('Country', 'obydullah-b2b-portal'); ?></label></th><td><input id="obbp_country" name="country" maxlength="2" value="<?php echo esc_attr(strtoupper($company['country'] ?? ($settings['default_country'] ?? 'BD'))); ?>"></td></tr>
+            <tr><th><label for="obbp_country"><?php esc_html_e('Country', 'obydullah-b2b-portal'); ?></label></th><td><input id="obbp_country" name="country" maxlength="2" value="<?php echo esc_attr(strtoupper($company['country'] ?? ($settings['default_country'] ?? 'GB'))); ?>"></td></tr>
             <tr><th><label for="obbp_price_list"><?php esc_html_e('Price list', 'obydullah-b2b-portal'); ?></label></th><td><select id="obbp_price_list" name="price_list_id"><option value="0"><?php esc_html_e('Use default list', 'obydullah-b2b-portal'); ?></option><?php foreach ($price_lists as $list) : ?><option value="<?php echo esc_attr($list['id']); ?>" <?php selected($company['price_list_id'] ?? 0, $list['id']); ?>><?php echo esc_html($list['name']); ?></option><?php endforeach; ?></select></td></tr>
-            <tr><th><label for="obbp_currency"><?php esc_html_e('Currency', 'obydullah-b2b-portal'); ?></label></th><td><input id="obbp_currency" name="currency" maxlength="10" value="<?php echo esc_attr(strtoupper($company['currency'] ?? '')); ?>" placeholder="<?php echo esc_attr($settings['default_currency'] ?? 'BDT'); ?>"></td></tr>
+            <tr><th><label for="obbp_currency"><?php esc_html_e('Currency', 'obydullah-b2b-portal'); ?></label></th><td><input id="obbp_currency" name="currency" maxlength="10" value="<?php echo esc_attr(strtoupper($company['currency'] ?? '')); ?>" placeholder="<?php echo esc_attr($settings['default_currency'] ?? 'GBP'); ?>"></td></tr>
             <?php $this->number_field('credit_limit', __('Credit limit', 'obydullah-b2b-portal'), $company['credit_limit'] ?? '0.00', '0.01'); ?>
             <?php $this->text_field('payment_terms', __('Payment terms', 'obydullah-b2b-portal'), $company['payment_terms'] ?? ''); ?>
             <tr><th><?php esc_html_e('Email notifications', 'obydullah-b2b-portal'); ?></th><td><label><input type="checkbox" name="email_enabled" value="1" <?php checked($company['email_enabled'] ?? 1, 1); ?>> <?php esc_html_e('Send portal notifications', 'obydullah-b2b-portal'); ?></label></td></tr>
@@ -559,9 +559,54 @@ final class OBBP_Admin
     {
         $this->cap('obbp_manage_settings');
         $this->verify_navigation_nonce();
-        $settings = wp_parse_args((array) get_option(OBBP_OPTION_SETTINGS, []), ['portal_page_id' => 0, 'default_country' => 'BD', 'default_currency' => 'BDT', 'email_from_name' => get_bloginfo('name'), 'email_enabled' => 1, 'delete_data_on_uninstall' => 0]);
+        $settings = wp_parse_args((array) get_option(OBBP_OPTION_SETTINGS, []), ['portal_page_id' => 0, 'default_country' => 'GB', 'default_currency' => 'GBP', 'email_from_name' => get_bloginfo('name'), 'email_enabled' => 1, 'delete_data_on_uninstall' => 0]);
         ?>
-        <div class="wrap obbp-admin"><h1><?php esc_html_e('B2B Portal Settings', 'obydullah-b2b-portal'); ?></h1><form method="post" action="<?php echo esc_url(admin_url('admin-post.php?action=obbp_action')); ?>"><input type="hidden" name="obbp_do" value="save_settings"><?php wp_nonce_field(OBBP_NONCE_ADMIN, 'obbp_nonce'); ?><table class="form-table"><tbody><tr><th><label for="obbp_portal_page"><?php esc_html_e('Portal page', 'obydullah-b2b-portal'); ?></label></th><td><select id="obbp_portal_page" name="portal_page_id"><?php echo wp_kses_post(wp_dropdown_pages(['selected' => $settings['portal_page_id'], 'show_option_none' => __('Select a page', 'obydullah-b2b-portal'), 'echo' => 0])); ?></select><p class="description"><?php esc_html_e('The selected page should contain the [obbp_portal] shortcode.', 'obydullah-b2b-portal'); ?></p></td></tr><?php $this->text_field('default_country', __('Default country', 'obydullah-b2b-portal'), $settings['default_country']); ?><?php $this->text_field('default_currency', __('Default currency', 'obydullah-b2b-portal'), $settings['default_currency']); ?><?php $this->text_field('email_from_name', __('Email sender name', 'obydullah-b2b-portal'), $settings['email_from_name']); ?><tr><th><?php esc_html_e('Email', 'obydullah-b2b-portal'); ?></th><td><label><input type="checkbox" name="email_enabled" value="1" <?php checked($settings['email_enabled'], 1); ?>> <?php esc_html_e('Enable portal emails', 'obydullah-b2b-portal'); ?></label></td></tr><tr><th><?php esc_html_e('Uninstall', 'obydullah-b2b-portal'); ?></th><td><label><input type="checkbox" name="delete_data_on_uninstall" value="1" <?php checked($settings['delete_data_on_uninstall'], 1); ?>> <?php esc_html_e('Delete all plugin data on uninstall', 'obydullah-b2b-portal'); ?></label></td></tr></tbody></table><?php submit_button(__('Save Settings', 'obydullah-b2b-portal')); ?></form><hr><form method="post" action="<?php echo esc_url(admin_url('admin-post.php?action=obbp_action')); ?>"><input type="hidden" name="obbp_do" value="resync_roles"><?php wp_nonce_field(OBBP_NONCE_ADMIN, 'obbp_nonce'); ?><button class="button"><?php esc_html_e('Synchronize Roles and Capabilities', 'obydullah-b2b-portal'); ?></button></form></div>
+        <div class="wrap obbp-admin"><h1><?php esc_html_e('B2B Portal Settings', 'obydullah-b2b-portal'); ?></h1><form method="post" action="<?php echo esc_url(admin_url('admin-post.php?action=obbp_action')); ?>"><input type="hidden" name="obbp_do" value="save_settings"><?php wp_nonce_field(OBBP_NONCE_ADMIN, 'obbp_nonce'); ?><table class="form-table"><tbody><tr><th><label for="obbp_portal_page"><?php esc_html_e('Portal page', 'obydullah-b2b-portal'); ?></label></th><td><select id="obbp_portal_page" name="portal_page_id"><?php echo wp_kses_post(wp_dropdown_pages(['selected' => $settings['portal_page_id'], 'show_option_none' => __('Select a page', 'obydullah-b2b-portal'), 'echo' => 0])); ?></select><p class="description"><?php esc_html_e('The selected page should contain the [obbp_portal] shortcode.', 'obydullah-b2b-portal'); ?></p></td></tr><?php
+        $countries = $this->country_options();
+        $country = strtoupper((string) ($settings['default_country'] ?? 'GB'));
+        if ($country && !isset($countries[$country])) {
+            $countries[$country] = $country . ' — ' . __('Custom', 'obydullah-b2b-portal');
+        }
+        ?>
+        <tr>
+            <th><label for="obbp_field_default_country"><?php esc_html_e('Default country', 'obydullah-b2b-portal'); ?></label></th>
+            <td>
+                <select id="obbp_field_default_country" name="default_country">
+                    <?php foreach ($countries as $code => $label) : ?>
+                        <option value="<?php echo esc_attr($code); ?>" <?php selected($country, $code); ?>><?php echo esc_html($label); ?></option>
+                    <?php endforeach; ?>
+                </select>
+                <p class="description"><?php esc_html_e('Used as the default country for new companies and catalog items.', 'obydullah-b2b-portal'); ?></p>
+            </td>
+        </tr><?php
+        $currencies = [
+            'BDT' => __('BDT — Bangladeshi Taka', 'obydullah-b2b-portal'),
+            'USD' => __('USD — US Dollar', 'obydullah-b2b-portal'),
+            'EUR' => __('EUR — Euro', 'obydullah-b2b-portal'),
+            'GBP' => __('GBP — British Pound', 'obydullah-b2b-portal'),
+            'INR' => __('INR — Indian Rupee', 'obydullah-b2b-portal'),
+            'AED' => __('AED — UAE Dirham', 'obydullah-b2b-portal'),
+            'SAR' => __('SAR — Saudi Riyal', 'obydullah-b2b-portal'),
+            'CAD' => __('CAD — Canadian Dollar', 'obydullah-b2b-portal'),
+            'AUD' => __('AUD — Australian Dollar', 'obydullah-b2b-portal'),
+            'JPY' => __('JPY — Japanese Yen', 'obydullah-b2b-portal'),
+        ];
+        $currency = strtoupper((string) ($settings['default_currency'] ?? 'GBP'));
+        if ($currency && !isset($currencies[$currency])) {
+            $currencies[$currency] = $currency . ' — ' . __('Custom', 'obydullah-b2b-portal');
+        }
+        ?>
+        <tr>
+            <th><label for="obbp_field_default_currency"><?php esc_html_e('Default currency', 'obydullah-b2b-portal'); ?></label></th>
+            <td>
+                <select id="obbp_field_default_currency" name="default_currency">
+                    <?php foreach ($currencies as $code => $label) : ?>
+                        <option value="<?php echo esc_attr($code); ?>" <?php selected($currency, $code); ?>><?php echo esc_html($label); ?></option>
+                    <?php endforeach; ?>
+                </select>
+                <p class="description"><?php esc_html_e('Used when a company or catalog item does not define its own currency.', 'obydullah-b2b-portal'); ?></p>
+            </td>
+        </tr><?php $this->text_field('email_from_name', __('Email sender name', 'obydullah-b2b-portal'), $settings['email_from_name']); ?><tr><th><?php esc_html_e('Email', 'obydullah-b2b-portal'); ?></th><td><label><input type="checkbox" name="email_enabled" value="1" <?php checked($settings['email_enabled'], 1); ?>> <?php esc_html_e('Enable portal emails', 'obydullah-b2b-portal'); ?></label></td></tr><tr><th><?php esc_html_e('Uninstall', 'obydullah-b2b-portal'); ?></th><td><label><input type="checkbox" name="delete_data_on_uninstall" value="1" <?php checked($settings['delete_data_on_uninstall'], 1); ?>> <?php esc_html_e('Delete all plugin data on uninstall', 'obydullah-b2b-portal'); ?></label></td></tr></tbody></table><?php submit_button(__('Save Settings', 'obydullah-b2b-portal')); ?></form><hr><form method="post" action="<?php echo esc_url(admin_url('admin-post.php?action=obbp_action')); ?>"><input type="hidden" name="obbp_do" value="resync_roles"><?php wp_nonce_field(OBBP_NONCE_ADMIN, 'obbp_nonce'); ?><button class="button"><?php esc_html_e('Synchronize Roles and Capabilities', 'obydullah-b2b-portal'); ?></button></form></div>
         <?php
     }
 
@@ -595,7 +640,7 @@ final class OBBP_Admin
             $currency = strtoupper($price_list['currency']);
         }
         if (!$currency) {
-            $currency = strtoupper((string) ($settings['default_currency'] ?? 'BDT'));
+            $currency = strtoupper((string) ($settings['default_currency'] ?? 'GBP'));
         }
         if (!preg_match('/^[A-Z0-9]{3,10}$/', $currency)) {
             return new WP_Error('obbp_currency_invalid', __('Enter a valid currency code.', 'obydullah-b2b-portal'));
@@ -615,7 +660,7 @@ final class OBBP_Admin
             'city' => sanitize_text_field(wp_unslash($_POST['city'] ?? '')),
             'state' => sanitize_text_field(wp_unslash($_POST['state'] ?? '')),
             'postcode' => sanitize_text_field(wp_unslash($_POST['postcode'] ?? '')),
-            'country' => strtoupper(substr(sanitize_text_field(wp_unslash($_POST['country'] ?? ($settings['default_country'] ?? 'BD'))), 0, 2)),
+            'country' => strtoupper(substr(sanitize_text_field(wp_unslash($_POST['country'] ?? ($settings['default_country'] ?? 'GB'))), 0, 2)),
             'price_list_id' => $price_list_id ?: null,
             'currency' => $currency,
             'credit_limit' => max(0, OBBP_Repository::money(sanitize_text_field(wp_unslash($_POST['credit_limit'] ?? 0)))),
@@ -938,8 +983,8 @@ final class OBBP_Admin
             return new WP_Error('obbp_forbidden', __('You are not allowed to perform this action.', 'obydullah-b2b-portal'));
         }
         $old = (array) get_option(OBBP_OPTION_SETTINGS, []);
-        $country = strtoupper(sanitize_text_field(wp_unslash($_POST['default_country'] ?? 'BD')));
-        $currency = strtoupper(sanitize_text_field(wp_unslash($_POST['default_currency'] ?? 'BDT')));
+        $country = strtoupper(sanitize_text_field(wp_unslash($_POST['default_country'] ?? 'GB')));
+        $currency = strtoupper(sanitize_text_field(wp_unslash($_POST['default_currency'] ?? 'GBP')));
         if (!preg_match('/^[A-Z]{2}$/', $country)) {
             return new WP_Error('obbp_country_invalid', __('Enter a two-letter country code.', 'obydullah-b2b-portal'));
         }
@@ -972,6 +1017,261 @@ final class OBBP_Admin
         ?>
         <table class="widefat striped"><thead><tr><th><?php esc_html_e('When', 'obydullah-b2b-portal'); ?></th><th><?php esc_html_e('Actor', 'obydullah-b2b-portal'); ?></th><th><?php esc_html_e('Object', 'obydullah-b2b-portal'); ?></th><th><?php esc_html_e('Action', 'obydullah-b2b-portal'); ?></th><th><?php esc_html_e('Message', 'obydullah-b2b-portal'); ?></th></tr></thead><tbody><?php if (!$rows) : ?><tr><td colspan="5"><?php esc_html_e('No activity found.', 'obydullah-b2b-portal'); ?></td></tr><?php endif; ?><?php foreach ($rows as $row) : ?><tr><td class="obbp-when"><?php echo esc_html($row['created_at']); ?></td><td><?php echo esc_html($row['user_login'] . ' (' . $row['actor_type'] . ')'); ?></td><td><?php echo esc_html($row['object_type'] . ' #' . $row['object_id']); ?></td><td><?php echo esc_html($row['action']); ?></td><td><?php echo esc_html($row['message']); ?></td></tr><?php endforeach; ?></tbody></table>
         <?php
+    }
+
+    private function country_options()
+    {
+        return [
+            'AD' => __('AD — Andorra', 'obydullah-b2b-portal'),
+            'AE' => __('AE — United Arab Emirates', 'obydullah-b2b-portal'),
+            'AF' => __('AF — Afghanistan', 'obydullah-b2b-portal'),
+            'AG' => __('AG — Antigua and Barbuda', 'obydullah-b2b-portal'),
+            'AI' => __('AI — Anguilla', 'obydullah-b2b-portal'),
+            'AL' => __('AL — Albania', 'obydullah-b2b-portal'),
+            'AM' => __('AM — Armenia', 'obydullah-b2b-portal'),
+            'AO' => __('AO — Angola', 'obydullah-b2b-portal'),
+            'AQ' => __('AQ — Antarctica', 'obydullah-b2b-portal'),
+            'AR' => __('AR — Argentina', 'obydullah-b2b-portal'),
+            'AS' => __('AS — American Samoa', 'obydullah-b2b-portal'),
+            'AT' => __('AT — Austria', 'obydullah-b2b-portal'),
+            'AU' => __('AU — Australia', 'obydullah-b2b-portal'),
+            'AW' => __('AW — Aruba', 'obydullah-b2b-portal'),
+            'AX' => __('AX — Åland Islands', 'obydullah-b2b-portal'),
+            'AZ' => __('AZ — Azerbaijan', 'obydullah-b2b-portal'),
+            'BA' => __('BA — Bosnia and Herzegovina', 'obydullah-b2b-portal'),
+            'BB' => __('BB — Barbados', 'obydullah-b2b-portal'),
+            'BD' => __('BD — Bangladesh', 'obydullah-b2b-portal'),
+            'BE' => __('BE — Belgium', 'obydullah-b2b-portal'),
+            'BF' => __('BF — Burkina Faso', 'obydullah-b2b-portal'),
+            'BG' => __('BG — Bulgaria', 'obydullah-b2b-portal'),
+            'BH' => __('BH — Bahrain', 'obydullah-b2b-portal'),
+            'BI' => __('BI — Burundi', 'obydullah-b2b-portal'),
+            'BJ' => __('BJ — Benin', 'obydullah-b2b-portal'),
+            'BL' => __('BL — Saint Barthélemy', 'obydullah-b2b-portal'),
+            'BM' => __('BM — Bermuda', 'obydullah-b2b-portal'),
+            'BN' => __('BN — Brunei Darussalam', 'obydullah-b2b-portal'),
+            'BO' => __('BO — Bolivia', 'obydullah-b2b-portal'),
+            'BQ' => __('BQ — Bonaire, Sint Eustatius and Saba', 'obydullah-b2b-portal'),
+            'BR' => __('BR — Brazil', 'obydullah-b2b-portal'),
+            'BS' => __('BS — Bahamas', 'obydullah-b2b-portal'),
+            'BT' => __('BT — Bhutan', 'obydullah-b2b-portal'),
+            'BV' => __('BV — Bouvet Island', 'obydullah-b2b-portal'),
+            'BW' => __('BW — Botswana', 'obydullah-b2b-portal'),
+            'BY' => __('BY — Belarus', 'obydullah-b2b-portal'),
+            'BZ' => __('BZ — Belize', 'obydullah-b2b-portal'),
+            'CA' => __('CA — Canada', 'obydullah-b2b-portal'),
+            'CC' => __('CC — Cocos Islands', 'obydullah-b2b-portal'),
+            'CD' => __('CD — DR Congo', 'obydullah-b2b-portal'),
+            'CF' => __('CF — Central African Republic', 'obydullah-b2b-portal'),
+            'CG' => __('CG — Congo', 'obydullah-b2b-portal'),
+            'CH' => __('CH — Switzerland', 'obydullah-b2b-portal'),
+            'CI' => __('CI — Côte d’Ivoire', 'obydullah-b2b-portal'),
+            'CK' => __('CK — Cook Islands', 'obydullah-b2b-portal'),
+            'CL' => __('CL — Chile', 'obydullah-b2b-portal'),
+            'CM' => __('CM — Cameroon', 'obydullah-b2b-portal'),
+            'CN' => __('CN — China', 'obydullah-b2b-portal'),
+            'CO' => __('CO — Colombia', 'obydullah-b2b-portal'),
+            'CR' => __('CR — Costa Rica', 'obydullah-b2b-portal'),
+            'CU' => __('CU — Cuba', 'obydullah-b2b-portal'),
+            'CV' => __('CV — Cabo Verde', 'obydullah-b2b-portal'),
+            'CW' => __('CW — Curaçao', 'obydullah-b2b-portal'),
+            'CX' => __('CX — Christmas Island', 'obydullah-b2b-portal'),
+            'CY' => __('CY — Cyprus', 'obydullah-b2b-portal'),
+            'CZ' => __('CZ — Czechia', 'obydullah-b2b-portal'),
+            'DE' => __('DE — Germany', 'obydullah-b2b-portal'),
+            'DJ' => __('DJ — Djibouti', 'obydullah-b2b-portal'),
+            'DK' => __('DK — Denmark', 'obydullah-b2b-portal'),
+            'DM' => __('DM — Dominica', 'obydullah-b2b-portal'),
+            'DO' => __('DO — Dominican Republic', 'obydullah-b2b-portal'),
+            'DZ' => __('DZ — Algeria', 'obydullah-b2b-portal'),
+            'EC' => __('EC — Ecuador', 'obydullah-b2b-portal'),
+            'EE' => __('EE — Estonia', 'obydullah-b2b-portal'),
+            'EG' => __('EG — Egypt', 'obydullah-b2b-portal'),
+            'EH' => __('EH — Western Sahara', 'obydullah-b2b-portal'),
+            'ER' => __('ER — Eritrea', 'obydullah-b2b-portal'),
+            'ES' => __('ES — Spain', 'obydullah-b2b-portal'),
+            'ET' => __('ET — Ethiopia', 'obydullah-b2b-portal'),
+            'FI' => __('FI — Finland', 'obydullah-b2b-portal'),
+            'FJ' => __('FJ — Fiji', 'obydullah-b2b-portal'),
+            'FK' => __('FK — Falkland Islands', 'obydullah-b2b-portal'),
+            'FM' => __('FM — Micronesia', 'obydullah-b2b-portal'),
+            'FO' => __('FO — Faroe Islands', 'obydullah-b2b-portal'),
+            'FR' => __('FR — France', 'obydullah-b2b-portal'),
+            'GA' => __('GA — Gabon', 'obydullah-b2b-portal'),
+            'GB' => __('GB — United Kingdom', 'obydullah-b2b-portal'),
+            'GD' => __('GD — Grenada', 'obydullah-b2b-portal'),
+            'GE' => __('GE — Georgia', 'obydullah-b2b-portal'),
+            'GF' => __('GF — French Guiana', 'obydullah-b2b-portal'),
+            'GG' => __('GG — Guernsey', 'obydullah-b2b-portal'),
+            'GH' => __('GH — Ghana', 'obydullah-b2b-portal'),
+            'GI' => __('GI — Gibraltar', 'obydullah-b2b-portal'),
+            'GL' => __('GL — Greenland', 'obydullah-b2b-portal'),
+            'GM' => __('GM — Gambia', 'obydullah-b2b-portal'),
+            'GN' => __('GN — Guinea', 'obydullah-b2b-portal'),
+            'GP' => __('GP — Guadeloupe', 'obydullah-b2b-portal'),
+            'GQ' => __('GQ — Equatorial Guinea', 'obydullah-b2b-portal'),
+            'GR' => __('GR — Greece', 'obydullah-b2b-portal'),
+            'GS' => __('GS — South Georgia and the South Sandwich Islands', 'obydullah-b2b-portal'),
+            'GT' => __('GT — Guatemala', 'obydullah-b2b-portal'),
+            'GU' => __('GU — Guam', 'obydullah-b2b-portal'),
+            'GW' => __('GW — Guinea-Bissau', 'obydullah-b2b-portal'),
+            'GY' => __('GY — Guyana', 'obydullah-b2b-portal'),
+            'HK' => __('HK — Hong Kong', 'obydullah-b2b-portal'),
+            'HM' => __('HM — Heard Island and McDonald Islands', 'obydullah-b2b-portal'),
+            'HN' => __('HN — Honduras', 'obydullah-b2b-portal'),
+            'HR' => __('HR — Croatia', 'obydullah-b2b-portal'),
+            'HT' => __('HT — Haiti', 'obydullah-b2b-portal'),
+            'HU' => __('HU — Hungary', 'obydullah-b2b-portal'),
+            'ID' => __('ID — Indonesia', 'obydullah-b2b-portal'),
+            'IE' => __('IE — Ireland', 'obydullah-b2b-portal'),
+            'IL' => __('IL — Israel', 'obydullah-b2b-portal'),
+            'IM' => __('IM — Isle of Man', 'obydullah-b2b-portal'),
+            'IN' => __('IN — India', 'obydullah-b2b-portal'),
+            'IO' => __('IO — British Indian Ocean Territory', 'obydullah-b2b-portal'),
+            'IQ' => __('IQ — Iraq', 'obydullah-b2b-portal'),
+            'IR' => __('IR — Iran', 'obydullah-b2b-portal'),
+            'IS' => __('IS — Iceland', 'obydullah-b2b-portal'),
+            'IT' => __('IT — Italy', 'obydullah-b2b-portal'),
+            'JE' => __('JE — Jersey', 'obydullah-b2b-portal'),
+            'JM' => __('JM — Jamaica', 'obydullah-b2b-portal'),
+            'JO' => __('JO — Jordan', 'obydullah-b2b-portal'),
+            'JP' => __('JP — Japan', 'obydullah-b2b-portal'),
+            'KE' => __('KE — Kenya', 'obydullah-b2b-portal'),
+            'KG' => __('KG — Kyrgyzstan', 'obydullah-b2b-portal'),
+            'KH' => __('KH — Cambodia', 'obydullah-b2b-portal'),
+            'KI' => __('KI — Kiribati', 'obydullah-b2b-portal'),
+            'KM' => __('KM — Comoros', 'obydullah-b2b-portal'),
+            'KN' => __('KN — Saint Kitts and Nevis', 'obydullah-b2b-portal'),
+            'KP' => __('KP — North Korea', 'obydullah-b2b-portal'),
+            'KR' => __('KR — South Korea', 'obydullah-b2b-portal'),
+            'KW' => __('KW — Kuwait', 'obydullah-b2b-portal'),
+            'KY' => __('KY — Cayman Islands', 'obydullah-b2b-portal'),
+            'KZ' => __('KZ — Kazakhstan', 'obydullah-b2b-portal'),
+            'LA' => __('LA — Laos', 'obydullah-b2b-portal'),
+            'LB' => __('LB — Lebanon', 'obydullah-b2b-portal'),
+            'LC' => __('LC — Saint Lucia', 'obydullah-b2b-portal'),
+            'LI' => __('LI — Liechtenstein', 'obydullah-b2b-portal'),
+            'LK' => __('LK — Sri Lanka', 'obydullah-b2b-portal'),
+            'LR' => __('LR — Liberia', 'obydullah-b2b-portal'),
+            'LS' => __('LS — Lesotho', 'obydullah-b2b-portal'),
+            'LT' => __('LT — Lithuania', 'obydullah-b2b-portal'),
+            'LU' => __('LU — Luxembourg', 'obydullah-b2b-portal'),
+            'LV' => __('LV — Latvia', 'obydullah-b2b-portal'),
+            'LY' => __('LY — Libya', 'obydullah-b2b-portal'),
+            'MA' => __('MA — Morocco', 'obydullah-b2b-portal'),
+            'MC' => __('MC — Monaco', 'obydullah-b2b-portal'),
+            'MD' => __('MD — Moldova', 'obydullah-b2b-portal'),
+            'ME' => __('ME — Montenegro', 'obydullah-b2b-portal'),
+            'MF' => __('MF — Saint Martin', 'obydullah-b2b-portal'),
+            'MG' => __('MG — Madagascar', 'obydullah-b2b-portal'),
+            'MH' => __('MH — Marshall Islands', 'obydullah-b2b-portal'),
+            'MK' => __('MK — North Macedonia', 'obydullah-b2b-portal'),
+            'ML' => __('ML — Mali', 'obydullah-b2b-portal'),
+            'MM' => __('MM — Myanmar', 'obydullah-b2b-portal'),
+            'MN' => __('MN — Mongolia', 'obydullah-b2b-portal'),
+            'MO' => __('MO — Macao', 'obydullah-b2b-portal'),
+            'MP' => __('MP — Northern Mariana Islands', 'obydullah-b2b-portal'),
+            'MQ' => __('MQ — Martinique', 'obydullah-b2b-portal'),
+            'MR' => __('MR — Mauritania', 'obydullah-b2b-portal'),
+            'MS' => __('MS — Montserrat', 'obydullah-b2b-portal'),
+            'MT' => __('MT — Malta', 'obydullah-b2b-portal'),
+            'MU' => __('MU — Mauritius', 'obydullah-b2b-portal'),
+            'MV' => __('MV — Maldives', 'obydullah-b2b-portal'),
+            'MW' => __('MW — Malawi', 'obydullah-b2b-portal'),
+            'MX' => __('MX — Mexico', 'obydullah-b2b-portal'),
+            'MY' => __('MY — Malaysia', 'obydullah-b2b-portal'),
+            'MZ' => __('MZ — Mozambique', 'obydullah-b2b-portal'),
+            'NA' => __('NA — Namibia', 'obydullah-b2b-portal'),
+            'NC' => __('NC — New Caledonia', 'obydullah-b2b-portal'),
+            'NE' => __('NE — Niger', 'obydullah-b2b-portal'),
+            'NF' => __('NF — Norfolk Island', 'obydullah-b2b-portal'),
+            'NG' => __('NG — Nigeria', 'obydullah-b2b-portal'),
+            'NI' => __('NI — Nicaragua', 'obydullah-b2b-portal'),
+            'NL' => __('NL — Netherlands', 'obydullah-b2b-portal'),
+            'NO' => __('NO — Norway', 'obydullah-b2b-portal'),
+            'NP' => __('NP — Nepal', 'obydullah-b2b-portal'),
+            'NR' => __('NR — Nauru', 'obydullah-b2b-portal'),
+            'NU' => __('NU — Niue', 'obydullah-b2b-portal'),
+            'NZ' => __('NZ — New Zealand', 'obydullah-b2b-portal'),
+            'OM' => __('OM — Oman', 'obydullah-b2b-portal'),
+            'PA' => __('PA — Panama', 'obydullah-b2b-portal'),
+            'PE' => __('PE — Peru', 'obydullah-b2b-portal'),
+            'PF' => __('PF — French Polynesia', 'obydullah-b2b-portal'),
+            'PG' => __('PG — Papua New Guinea', 'obydullah-b2b-portal'),
+            'PH' => __('PH — Philippines', 'obydullah-b2b-portal'),
+            'PK' => __('PK — Pakistan', 'obydullah-b2b-portal'),
+            'PL' => __('PL — Poland', 'obydullah-b2b-portal'),
+            'PM' => __('PM — Saint Pierre and Miquelon', 'obydullah-b2b-portal'),
+            'PN' => __('PN — Pitcairn', 'obydullah-b2b-portal'),
+            'PR' => __('PR — Puerto Rico', 'obydullah-b2b-portal'),
+            'PS' => __('PS — Palestine', 'obydullah-b2b-portal'),
+            'PT' => __('PT — Portugal', 'obydullah-b2b-portal'),
+            'PW' => __('PW — Palau', 'obydullah-b2b-portal'),
+            'PY' => __('PY — Paraguay', 'obydullah-b2b-portal'),
+            'QA' => __('QA — Qatar', 'obydullah-b2b-portal'),
+            'RE' => __('RE — Réunion', 'obydullah-b2b-portal'),
+            'RO' => __('RO — Romania', 'obydullah-b2b-portal'),
+            'RS' => __('RS — Serbia', 'obydullah-b2b-portal'),
+            'RU' => __('RU — Russia', 'obydullah-b2b-portal'),
+            'RW' => __('RW — Rwanda', 'obydullah-b2b-portal'),
+            'SA' => __('SA — Saudi Arabia', 'obydullah-b2b-portal'),
+            'SB' => __('SB — Solomon Islands', 'obydullah-b2b-portal'),
+            'SC' => __('SC — Seychelles', 'obydullah-b2b-portal'),
+            'SD' => __('SD — Sudan', 'obydullah-b2b-portal'),
+            'SE' => __('SE — Sweden', 'obydullah-b2b-portal'),
+            'SG' => __('SG — Singapore', 'obydullah-b2b-portal'),
+            'SH' => __('SH — Saint Helena', 'obydullah-b2b-portal'),
+            'SI' => __('SI — Slovenia', 'obydullah-b2b-portal'),
+            'SJ' => __('SJ — Svalbard and Jan Mayen', 'obydullah-b2b-portal'),
+            'SK' => __('SK — Slovakia', 'obydullah-b2b-portal'),
+            'SL' => __('SL — Sierra Leone', 'obydullah-b2b-portal'),
+            'SM' => __('SM — San Marino', 'obydullah-b2b-portal'),
+            'SN' => __('SN — Senegal', 'obydullah-b2b-portal'),
+            'SO' => __('SO — Somalia', 'obydullah-b2b-portal'),
+            'SR' => __('SR — Suriname', 'obydullah-b2b-portal'),
+            'SS' => __('SS — South Sudan', 'obydullah-b2b-portal'),
+            'ST' => __('ST — São Tomé and Príncipe', 'obydullah-b2b-portal'),
+            'SV' => __('SV — El Salvador', 'obydullah-b2b-portal'),
+            'SX' => __('SX — Sint Maarten', 'obydullah-b2b-portal'),
+            'SY' => __('SY — Syria', 'obydullah-b2b-portal'),
+            'SZ' => __('SZ — Eswatini', 'obydullah-b2b-portal'),
+            'TC' => __('TC — Turks and Caicos Islands', 'obydullah-b2b-portal'),
+            'TD' => __('TD — Chad', 'obydullah-b2b-portal'),
+            'TF' => __('TF — French Southern Territories', 'obydullah-b2b-portal'),
+            'TG' => __('TG — Togo', 'obydullah-b2b-portal'),
+            'TH' => __('TH — Thailand', 'obydullah-b2b-portal'),
+            'TJ' => __('TJ — Tajikistan', 'obydullah-b2b-portal'),
+            'TK' => __('TK — Tokelau', 'obydullah-b2b-portal'),
+            'TL' => __('TL — Timor-Leste', 'obydullah-b2b-portal'),
+            'TM' => __('TM — Turkmenistan', 'obydullah-b2b-portal'),
+            'TN' => __('TN — Tunisia', 'obydullah-b2b-portal'),
+            'TO' => __('TO — Tonga', 'obydullah-b2b-portal'),
+            'TR' => __('TR — Türkiye', 'obydullah-b2b-portal'),
+            'TT' => __('TT — Trinidad and Tobago', 'obydullah-b2b-portal'),
+            'TV' => __('TV — Tuvalu', 'obydullah-b2b-portal'),
+            'TW' => __('TW — Taiwan', 'obydullah-b2b-portal'),
+            'TZ' => __('TZ — Tanzania', 'obydullah-b2b-portal'),
+            'UA' => __('UA — Ukraine', 'obydullah-b2b-portal'),
+            'UG' => __('UG — Uganda', 'obydullah-b2b-portal'),
+            'UM' => __('UM — U.S. Minor Outlying Islands', 'obydullah-b2b-portal'),
+            'US' => __('US — United States', 'obydullah-b2b-portal'),
+            'UY' => __('UY — Uruguay', 'obydullah-b2b-portal'),
+            'UZ' => __('UZ — Uzbekistan', 'obydullah-b2b-portal'),
+            'VA' => __('VA — Holy See', 'obydullah-b2b-portal'),
+            'VC' => __('VC — Saint Vincent and the Grenadines', 'obydullah-b2b-portal'),
+            'VE' => __('VE — Venezuela', 'obydullah-b2b-portal'),
+            'VG' => __('VG — British Virgin Islands', 'obydullah-b2b-portal'),
+            'VI' => __('VI — U.S. Virgin Islands', 'obydullah-b2b-portal'),
+            'VN' => __('VN — Viet Nam', 'obydullah-b2b-portal'),
+            'VU' => __('VU — Vanuatu', 'obydullah-b2b-portal'),
+            'WF' => __('WF — Wallis and Futuna', 'obydullah-b2b-portal'),
+            'WS' => __('WS — Samoa', 'obydullah-b2b-portal'),
+            'YE' => __('YE — Yemen', 'obydullah-b2b-portal'),
+            'YT' => __('YT — Mayotte', 'obydullah-b2b-portal'),
+            'ZA' => __('ZA — South Africa', 'obydullah-b2b-portal'),
+            'ZM' => __('ZM — Zambia', 'obydullah-b2b-portal'),
+            'ZW' => __('ZW — Zimbabwe', 'obydullah-b2b-portal'),
+        ];
     }
 
     private function text_field($name, $label, $value, $required = false, $type = 'text')
