@@ -15,16 +15,13 @@ into a front-end portal, request quotes, and accept or reject quotations.
 - **Requires:** WordPress 6.5+, PHP 8.0+
 - **Text domain:** `obydullah-b2b-portal`
 
-Deliberately excludes payments, accounting, inventory, credit scoring, and tax calculation —
-see [`docs/plan.md`](docs/plan.md) for the original scope.
-
 ## Installation
 
 1. Copy the plugin folder to `wp-content/plugins/obydullah-b2b-portal`.
 2. Activate **Obydullah B2B Portal** from the Plugins screen. Activation creates the
    `wp_obbp_*` tables, installs the roles, and schedules the daily `obbp_expire_quotes` cron.
 3. Open **B2B Portal → Settings** and set the default currency, default country, and
-   *Portal page* (a page containing the `[obbp_portal]` shortcode).
+   _Portal page_ (a page containing the `[obbp_portal]` shortcode).
 4. Add your first company and contact. Link the contact to an existing WordPress user, then
    approve the company — approval grants that linked user portal access and emails them.
 
@@ -35,10 +32,10 @@ deactivate and reactivate the plugin.
 
 Add `[obbp_portal]` to any page. Optional attributes:
 
-| Shortcode | Attributes | Purpose |
-| --- | --- | --- |
-| `[obbp_portal]` | `default_view`, `title` | Full portal. `default_view` is the view shown before any `obbp_view` query arg. |
-| `[obbp_catalog]` | — | Standalone catalog browser. |
+| Shortcode        | Attributes              | Purpose                                                                         |
+| ---------------- | ----------------------- | ------------------------------------------------------------------------------- |
+| `[obbp_portal]`  | `default_view`, `title` | Full portal. `default_view` is the view shown before any `obbp_view` query arg. |
+| `[obbp_catalog]` | —                       | Standalone catalog browser.                                                     |
 
 Views are driven by `?obbp_view=`: `dashboard`, `catalog`, `rfqs`, `rfq`, `quotes`, `quote`,
 `orders`, `order`. Anything else falls back to `default_view`, and then to `dashboard`. The
@@ -48,15 +45,15 @@ company ownership before rendering, so guessing an `obbp_id` shows nothing.
 
 ## Roles and capabilities
 
-| Role | Purpose |
-| --- | --- |
-| `administrator` | Receives every `obbp_*` capability on activation. |
-| `obbp_manager` (B2B Manager) | All admin capabilities. |
-| `obbp_sales` (B2B Sales) | Catalog, price lists, RFQs, quotes, purchase orders, activity — but not companies, settings, or CSV. |
+| Role                           | Purpose                                                                                                                                  |
+| ------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| `administrator`                | Receives every `obbp_*` capability on activation.                                                                                        |
+| `obbp_manager` (B2B Manager)   | All admin capabilities.                                                                                                                  |
+| `obbp_sales` (B2B Sales)       | Catalog, price lists, RFQs, quotes, purchase orders, activity — but not companies, settings, or CSV.                                     |
 | `obbp_customer` (B2B Customer) | `obbp_access_portal`, `obbp_submit_rfq`, `obbp_view_rfqs`, `obbp_view_quotes`, `obbp_accept_quotes`, `obbp_view_orders`, `obbp_reorder`. |
 
 Portal capabilities are granted at company level, not role level: a user must hold
-`obbp_access_portal` *and* be linked to a company whose status is `approved`, either as the
+`obbp_access_portal` _and_ be linked to a company whose status is `approved`, either as the
 company owner or as an active contact. Use **Settings → Synchronize roles** after editing
 roles manually.
 
@@ -107,13 +104,13 @@ disagree, the list is skipped and the customer's own currency is used.
 **B2B Portal → Import / Export**. Exports stream as CSV downloads; imports are validated
 row by row and a bad row never aborts the batch.
 
-| Entity | Import value | Export columns |
-| --- | --- | --- |
-| Companies | `companies` | name, email, phone, website, tax_id, address_line1, address_line2, city, state, postcode, country, status, status_note, price_list_id, currency, payment_terms |
-| Catalog | `catalog` | id, sku, title, description, unit, price, currency, availability, min_qty, qty_step, lead_time_days, tax_rate, is_service, portal_visible, post_status |
-| Price lists | `price_lists` | name, slug, description, currency, is_default, is_active, valid_from, valid_to |
-| Price list items | `price_list` (alias `price_list_items`) | id, price_list_id, product_id, sku, unit_price, min_qty, qty_step, lead_time_days, is_active, note |
-| RFQs / Quotes / POs / Activity | export only | see the Import / Export screen |
+| Entity                         | Import value                            | Export columns                                                                                                                                                 |
+| ------------------------------ | --------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Companies                      | `companies`                             | name, email, phone, website, tax_id, address_line1, address_line2, city, state, postcode, country, status, status_note, price_list_id, currency, payment_terms |
+| Catalog                        | `catalog`                               | id, sku, title, description, unit, price, currency, availability, min_qty, qty_step, lead_time_days, tax_rate, is_service, portal_visible, post_status         |
+| Price lists                    | `price_lists`                           | name, slug, description, currency, is_default, is_active, valid_from, valid_to                                                                                 |
+| Price list items               | `price_list` (alias `price_list_items`) | id, price_list_id, product_id, sku, unit_price, min_qty, qty_step, lead_time_days, is_active, note                                                             |
+| RFQs / Quotes / POs / Activity | export only                             | see the Import / Export screen                                                                                                                                 |
 
 ### Round-trip guarantee
 
@@ -129,7 +126,7 @@ Import details worth knowing:
 - `price_lists` requires `name` and `currency`; an empty `slug` is derived from the name.
   Marking a list `is_default` deactivates the default flag on every other list.
 - `price_list` items require `sku` and `unit_price` and resolve their list from the row's
-  `price_list_id`, falling back to the *Price list ID* field on the form. Rows upsert on
+  `price_list_id`, falling back to the _Price list ID_ field on the form. Rows upsert on
   `UNIQUE KEY list_product`, so `id` and `created_at` survive a re-import.
 - Tolerates a trailing empty column and short rows, so files saved by Excel and Google Sheets
   import cleanly. Genuinely over-wide rows are reported per line.
@@ -140,7 +137,7 @@ Import details worth knowing:
 
 `status` is a workflow state with side effects — approval links the primary contact to an
 existing WordPress user and every transition sends an email. It is therefore **opt-in**: tick
-*Apply company status from the CSV* to honour it.
+_Apply company status from the CSV_ to honour it.
 
 When enabled, changes are routed through `OBBP_Workflow::set_company_status()` so the transition
 table, the active-primary-contact requirement, user linking, the audit log, and notifications
@@ -165,7 +162,7 @@ all still apply. Consequences:
   non-numeric cells to defuse spreadsheet formula injection.
 - Uploads are limited to 5 MB and read with `is_uploaded_file()`.
 - `uninstall.php` clears the cron, removes the plugin's roles and `obbp_*` capabilities, and
-  drops the tables, catalog posts, and plugin user meta only when *Delete data on uninstall*
+  drops the tables, catalog posts, and plugin user meta only when _Delete data on uninstall_
   was enabled. It never creates or deletes WordPress users.
 
 ## Scheduled work
@@ -190,17 +187,17 @@ docker compose run --rm --no-deps --entrypoint wp wp-cli \
 
 ## File map
 
-| Path | Role |
-| --- | --- |
-| `obydullah-b2b-portal.php` | Bootstrap, constants, activation/deactivation hooks. |
-| `includes/class-obbp-activator.php` | Schema creation, `dbDelta` upgrades, cron. |
-| `includes/class-obbp-roles.php` | Roles and capabilities. |
-| `includes/class-obbp-repository.php` | Table names, CRUD helpers, pricing, access checks. |
-| `includes/class-obbp-catalog.php` | `obbp_product` registration, product read helpers. |
-| `includes/class-obbp-workflow.php` | All state machines and transactions. |
-| `includes/class-obbp-mailer.php` | Notification emails. |
-| `includes/class-obbp-csv.php` | CSV import/export. |
-| `includes/class-obbp-admin.php` | Admin screens and the admin action dispatcher. |
-| `includes/class-obbp-portal.php` | Front-end portal, shortcodes, quote CSV download. |
-| `docs/plan.md` | Original scope and data model. |
-| `docs/cases.md` | Case-by-case behaviour and edge cases. |
+| Path                                 | Role                                                 |
+| ------------------------------------ | ---------------------------------------------------- |
+| `obydullah-b2b-portal.php`           | Bootstrap, constants, activation/deactivation hooks. |
+| `includes/class-obbp-activator.php`  | Schema creation, `dbDelta` upgrades, cron.           |
+| `includes/class-obbp-roles.php`      | Roles and capabilities.                              |
+| `includes/class-obbp-repository.php` | Table names, CRUD helpers, pricing, access checks.   |
+| `includes/class-obbp-catalog.php`    | `obbp_product` registration, product read helpers.   |
+| `includes/class-obbp-workflow.php`   | All state machines and transactions.                 |
+| `includes/class-obbp-mailer.php`     | Notification emails.                                 |
+| `includes/class-obbp-csv.php`        | CSV import/export.                                   |
+| `includes/class-obbp-admin.php`      | Admin screens and the admin action dispatcher.       |
+| `includes/class-obbp-portal.php`     | Front-end portal, shortcodes, quote CSV download.    |
+| `docs/plan.md`                       | Original scope and data model.                       |
+| `docs/cases.md`                      | Case-by-case behaviour and edge cases.               |
