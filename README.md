@@ -4,8 +4,8 @@
 
 📌 **Download the latest stable release:** https://wordpress.org/plugins/obydullah-b2b-portal/
 
-![PHP](https://img.shields.io/badge/PHP-8.0-777BB4?logo=php&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-6.5-21759B?logo=wordpress&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-8.5-777BB4?logo=php&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-7.2-21759B?logo=wordpress&logoColor=white)
 ![License](https://img.shields.io/badge/License-GPLv2-orange)
 ![Version](https://img.shields.io/badge/Version-1.0.1-informational)
 
