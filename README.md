@@ -1,9 +1,6 @@
 # Obydullah B2B Portal
 
 [![Download from WordPress.org](https://img.shields.io/badge/Download-WordPress.org-%230645ad?logo=wordpress&logoColor=white)](https://wordpress.org/plugins/obydullah-b2b-portal/)
-
-📌 **Download the latest stable release:** https://wordpress.org/plugins/obydullah-b2b-portal/
-
 ![PHP](https://img.shields.io/badge/PHP-8.5-777BB4?logo=php&logoColor=white)
 ![WordPress](https://img.shields.io/badge/WordPress-7.2-21759B?logo=wordpress&logoColor=white)
 ![License](https://img.shields.io/badge/License-GPLv2-orange)
