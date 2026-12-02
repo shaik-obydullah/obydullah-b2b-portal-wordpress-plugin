@@ -12,7 +12,6 @@ into a front-end portal, request quotes, and accept or reject quotations.
 
 - **Version:** 1.0.1
 - **Requires:** WordPress 6.5+, PHP 8.0+
-- **Text domain:** `obydullah-b2b-portal`
 
 ## Installation
 
